@@ -424,6 +424,37 @@ h2{font-size:12px;font-weight:600;letter-spacing:.1em;color:var(--ink3);
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 """
 
+
+# ---- 3D 封包流向圖的資料（AP → Alta → RB4011 → HiNet/5G）----
+_ap = {}
+for _a in D.get("aps", []):
+    _k = _a.get("ip") or _a.get("device") or _a.get("name")
+    _e = _ap.setdefault(_k, {"name": _a.get("device") or _a.get("name") or "AP", "ip": _a.get("ip") or "",
+                             "clients": 0, "port": _a.get("up_port")})
+    # dev_clients = 整台 AP 的人數(含 6 GHz);舊資料沒有這欄時退回只算 5 GHz
+    _e["clients"] += (_a.get("dev_clients") if _a.get("dev_clients") is not None else (_a.get("clients") or 0))
+_aps = sorted(_ap.values(), key=lambda e: (e["port"] or 99, e["ip"]))
+for _e in _aps:
+    if _e["ip"] and not str(_e["name"]).isdigit():
+        _e["name"] = f'{_e["name"]} .{_e["ip"].rsplit(".", 1)[-1]}'
+_sw = (D.get("switches") or [{}])[0]
+_mt = D.get("mikrotik") or {}
+_wans = _mt.get("wans") or []
+_act = next((w["name"] for w in _wans if w.get("active")), "")
+FLOW = {
+    "ts": D.get("ts"),
+    "aps": _aps,
+    "sw": {"name": _sw.get("name") and "Alta 交換器", "poe_used": _sw.get("poe_used"),
+           "ports": [{"idx": x.get("idx"), "up": x.get("up")} for x in _sw.get("ports", [])],
+           "ports_up": sum(1 for x in _sw.get("ports", []) if x.get("up")), "ports_total": 18},
+    "mt": {"ok": _mt.get("ok", False), "cpu": _mt.get("cpu"), "down": _mt.get("down_mbps"), "up": _mt.get("up_mbps"),
+           "leases": _mt.get("leases_bound"), "pool": _mt.get("pool_capacity"),
+           "active": "5G" if _act.startswith("5G") else "HiNet",
+           "hinet_up": any(w.get("running") for w in _wans if w["name"].startswith("HiNet")),
+           "g5_up": any(w.get("running") for w in _wans if w["name"].startswith("5G"))},
+}
+FLOW_JSON = json.dumps(FLOW, ensure_ascii=False).replace("</", "<\\/")
+
 SSID_TXT = (" · SSID " + " / ".join(esc(x) for x in D.get("ssids", []))) if D.get("ssids") else ""
 
 # 左上角 logo:內嵌成 data URI,Pages 只發布 HTML/JSON 也能顯示
@@ -450,6 +481,10 @@ HTML = f"""<title>{esc(D['site'])}網路戰情室</title>
       <div class="kpi"><b>{s['spares']}</b><span>備用機</span></div>
     </div>
   </div>
+
+  <h2>封包流向（3D）</h2>
+  <div id="flow3d-slot" class="flow3d-slot"></div>
+  <script type="application/json" id="flow-data">{FLOW_JSON}</script>
 
   <h2>核心路由 MikroTik RB4011</h2>
   {mt_html}
@@ -537,6 +572,31 @@ HTML += """
   window.addEventListener("online", refresh);
   setInterval(function () { if (Date.now() - last >= 175000) refresh(); }, 15000);
 })();
+</script>"""
+
+# 3D 流向圖：three.js 從 CDN 載入，程式碼放在 flow3d.js
+HTML += """
+<style>
+.flow3d-slot{height:460px;border:1px solid var(--line);border-radius:4px;background:var(--panel);position:relative;overflow:hidden;margin-bottom:8px}
+.flow3d{position:absolute;inset:0}
+.flow3d canvas{display:block}
+.flow3d-labels{position:absolute;inset:0}
+.f3l{font:12px "IBM Plex Sans","Noto Sans TC",sans-serif;color:var(--ink);background:var(--panel);opacity:.93;
+  border:1px solid var(--line);border-radius:3px;padding:2px 7px;white-space:nowrap;text-align:center;pointer-events:none;line-height:1.4}
+.f3l div{font-weight:600}
+.f3l b{font-family:"IBM Plex Mono",monospace;font-weight:600}
+.f3l.warn{border-color:var(--warn);color:var(--warn)} .f3l.crit{border-color:var(--crit);color:var(--crit)}
+.f3l.on{border-color:var(--ok);color:var(--ok)} .f3l.off{color:var(--ink3)} .f3l .x{color:var(--crit)}
+.flow3d-legend{position:absolute;left:10px;top:8px;z-index:2;font-size:12px;color:var(--ink2);display:flex;gap:14px;pointer-events:none}
+.flow3d-legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px;vertical-align:middle}
+.flow3d-legend i.up{background:var(--warn)} .flow3d-legend i.down{background:var(--info)}
+.flow3d-legend .hint{color:var(--ink3)}
+.flow3d-fallback{padding:40px;text-align:center;color:var(--ink3)}
+@media (max-width:640px){.flow3d-slot{height:360px}.f3l{font-size:11px}}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script type="module">
+""" + open(os.path.join(HERE, "flow3d.js")).read() + """
 </script>"""
 
 out = os.path.join(HERE, "dashboard.html")

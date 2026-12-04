@@ -388,6 +388,9 @@ def main():
                 "weakest": None if virtual else min([c["signal"] for c in weak_by_ap.get(mac, [])], default=None),
                 "uptime": d.get("uptime") or 0,
                 "clients": r5.get("num_sta") or 0,
+                # 整台 AP 的人數(含 2.4/6 GHz);雙 5G 機種只記在第一筆,避免重複計算
+                "dev_clients": 0 if virtual else (d.get("num_sta") or 0),
+                "clients_6g": 0 if virtual else sum(r.get("num_sta") or 0 for r in d.get("radio_table_stats", []) if r.get("radio") == "6e"),
                 "channel": ch,
                 "bw": r5.get("bw") or c5.get("ht") or 0,
                 "dfs": dfs(ch),
@@ -776,7 +779,7 @@ def main():
             "spares": len(spares),
             "switches": len(switches),
             "switches_online": sum(1 for x in switches if x["online"]),
-            "clients": sum(a["clients"] for a in aps),
+            "clients": sum(a.get("dev_clients", a["clients"]) for a in aps),
             "crit": sum(1 for i in issues if i["sev"] == "crit"),
             "warn": sum(1 for i in issues if i["sev"] == "warn"),
         },
