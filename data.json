@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-04 10:39:19",
+ "ts": "2026-12-04 10:42:24",
  "site": "全國資訊主管聯誼會",
  "ssids": [
   "MoDA"
@@ -9,7 +9,7 @@
   "board": "RB4011iGS+",
   "version": "6.48.4 (stable)",
   "cpu": 5,
-  "uptime": "17:58:15",
+  "uptime": "18:01:21",
   "cpu_temp": 38,
   "psu_fail": [],
   "wan_name": "HiNet(pppoe-out1)",
@@ -30,14 +30,14 @@
     "active": false
    }
   ],
-  "down_mbps": 127.43,
-  "up_mbps": 34.96,
-  "leases_bound": 188,
-  "clients": 183,
+  "down_mbps": 138.74,
+  "up_mbps": 12.39,
+  "leases_bound": 190,
+  "clients": 185,
   "infra": 5,
   "pool_range": "192.168.50.2-192.168.50.254;192.168.51.1-192.168.51.254",
   "pool_capacity": 507,
-  "pool_used_pct": 37.1
+  "pool_used_pct": 37.5
  },
  "crs": null,
  "mt_configured": true,
@@ -51,9 +51,9 @@
    "ip": "192.168.50.246",
    "weak": 3,
    "slow": 4,
-   "weakest": -78,
-   "uptime": 27385,
-   "clients": 29,
+   "weakest": -84,
+   "uptime": 27602,
+   "clients": 27,
    "channel": 64,
    "bw": 40,
    "dfs": true,
@@ -64,12 +64,12 @@
    "max_txpower": 26,
    "min_rssi_on": true,
    "min_rssi": -75,
-   "cpu": 12.8,
+   "cpu": 17.7,
    "mem": 40.7,
-   "airtime": 14,
-   "self_use": 9,
-   "interference": 5,
-   "tx_retry": 9.4,
+   "airtime": 39,
+   "self_use": 35,
+   "interference": 4,
+   "tx_retry": 7.2,
    "retry_ok": true,
    "up_sw": "全國資訊主管聯誼會",
    "up_port": 3,
@@ -81,10 +81,10 @@
    "virtual": false,
    "radio": "wifi1",
    "ip": "192.168.50.251",
-   "weak": 3,
-   "slow": 2,
-   "weakest": -81,
-   "uptime": 62142,
+   "weak": 6,
+   "slow": 4,
+   "weakest": -89,
+   "uptime": 62363,
    "clients": 23,
    "channel": 44,
    "bw": 40,
@@ -96,12 +96,12 @@
    "max_txpower": 26,
    "min_rssi_on": true,
    "min_rssi": -75,
-   "cpu": 17.8,
-   "mem": 39.9,
-   "airtime": 30,
-   "self_use": 25,
-   "interference": 5,
-   "tx_retry": 12.7,
+   "cpu": 14.3,
+   "mem": 40.0,
+   "airtime": 22,
+   "self_use": 18,
+   "interference": 4,
+   "tx_retry": 7.4,
    "retry_ok": true,
    "up_sw": "全國資訊主管聯誼會",
    "up_port": 1,
@@ -114,10 +114,10 @@
    "radio": "wifi1",
    "ip": "192.168.50.245",
    "weak": 0,
-   "slow": 0,
+   "slow": 1,
    "weakest": null,
-   "uptime": 58881,
-   "clients": 11,
+   "uptime": 59084,
+   "clients": 14,
    "channel": 36,
    "bw": 40,
    "dfs": false,
@@ -128,12 +128,12 @@
    "max_txpower": 26,
    "min_rssi_on": true,
    "min_rssi": -75,
-   "cpu": 25.3,
+   "cpu": 6.8,
    "mem": 44.0,
-   "airtime": 23,
-   "self_use": 21,
-   "interference": 2,
-   "tx_retry": 100.0,
+   "airtime": 14,
+   "self_use": 14,
+   "interference": 0,
+   "tx_retry": 10.2,
    "retry_ok": true,
    "up_sw": "全國資訊主管聯誼會",
    "up_port": 4,
@@ -146,9 +146,9 @@
    "radio": "wifi1",
    "ip": "192.168.50.252",
    "weak": 0,
-   "slow": 1,
+   "slow": 3,
    "weakest": null,
-   "uptime": 62159,
+   "uptime": 62392,
    "clients": 23,
    "channel": 140,
    "bw": 40,
@@ -160,12 +160,12 @@
    "max_txpower": 26,
    "min_rssi_on": true,
    "min_rssi": -75,
-   "cpu": 29.2,
-   "mem": 60.7,
-   "airtime": 39,
-   "self_use": 36,
-   "interference": 3,
-   "tx_retry": 8.7,
+   "cpu": 26.8,
+   "mem": 60.8,
+   "airtime": 22,
+   "self_use": 21,
+   "interference": 1,
+   "tx_retry": 10.5,
    "retry_ok": true,
    "up_sw": "全國資訊主管聯誼會",
    "up_port": 2,
@@ -178,10 +178,10 @@
    "radio": "wifi1",
    "ip": "192.168.50.250",
    "weak": 0,
-   "slow": 2,
+   "slow": 1,
    "weakest": null,
-   "uptime": 61211,
-   "clients": 24,
+   "uptime": 61444,
+   "clients": 28,
    "channel": 161,
    "bw": 40,
    "dfs": false,
@@ -192,12 +192,12 @@
    "max_txpower": 26,
    "min_rssi_on": true,
    "min_rssi": -75,
-   "cpu": 40.7,
-   "mem": 61.5,
-   "airtime": 37,
-   "self_use": 29,
-   "interference": 8,
-   "tx_retry": 6.4,
+   "cpu": 52.1,
+   "mem": 61.6,
+   "airtime": 45,
+   "self_use": 34,
+   "interference": 11,
+   "tx_retry": 8.8,
    "retry_ok": true,
    "up_sw": "全國資訊主管聯誼會",
    "up_port": 5,
@@ -214,11 +214,11 @@
    "model": "Alta · 6/18 埠使用中",
    "online": true,
    "at_venue": true,
-   "poe_used": 39.5,
+   "poe_used": 43.6,
    "poe_budget": null,
    "poe_budget_est": false,
    "poe_pct": null,
-   "temp": 34.8,
+   "temp": 34.7,
    "ports": [
     {
      "idx": 1,
@@ -227,7 +227,7 @@
      "up": true,
      "speed": 1000,
      "poe": true,
-     "poe_w": 8.9
+     "poe_w": 8.8
     },
     {
      "idx": 2,
@@ -236,7 +236,7 @@
      "up": true,
      "speed": 1000,
      "poe": true,
-     "poe_w": 7.6
+     "poe_w": 7.5
     },
     {
      "idx": 3,
@@ -245,7 +245,7 @@
      "up": true,
      "speed": 1000,
      "poe": true,
-     "poe_w": 8.5
+     "poe_w": 9.3
     },
     {
      "idx": 4,
@@ -254,7 +254,7 @@
      "up": true,
      "speed": 1000,
      "poe": true,
-     "poe_w": 7.1
+     "poe_w": 10
     },
     {
      "idx": 5,
@@ -263,7 +263,7 @@
      "up": true,
      "speed": 1000,
      "poe": true,
-     "poe_w": 7.4
+     "poe_w": 8
     },
     {
      "idx": 16,
@@ -279,15 +279,8 @@
  ],
  "issues": [
   {
-   "sev": "crit",
-   "title": "AP U6 Pro TX 重試 100.0%",
-   "detail": "每 100 個封包有 100 個要重送。這台目前有 0 位用戶訊號低於 -75 dBm,座位離 AP 太遠是主因。",
-   "fix": "確認 AP U6 Pro 涵蓋的座位區有無死角(牆柱遮蔽、AP 被布幔擋住)。與會者不會移動,唯一解是把 AP 移近人群或在該區補一台,不要用降功率的方式處理。",
-   "key": "AP U# Pro TX 重試 #%"
-  },
-  {
    "sev": "warn",
-   "title": "AP 4 有 3 位用戶訊號低於 -75 dBm(最弱 -78 dBm)",
+   "title": "AP 4 有 3 位用戶訊號低於 -75 dBm(最弱 -84 dBm)",
    "detail": "座位涵蓋不足,這些用戶容易速度慢或斷線。",
    "fix": "到 AP 4 涵蓋的座位區實測訊號,找出死角;必要時把備用機架在該區。若 SSID 有設最低資料速率,大量出現時先把它切回自動(UniFi → 設定 → WiFi → 該 SSID → 進階 → Minimum Data Rate Control),以免有人完全無法上網。",
    "key": "AP 4 有 # 位用戶訊號低於 -# dBm(最弱 -# dBm)"
@@ -301,21 +294,21 @@
   },
   {
    "sev": "warn",
-   "title": "AP 5 有 3 位用戶訊號低於 -75 dBm(最弱 -81 dBm)",
+   "title": "AP 5 有 6 位用戶訊號低於 -75 dBm(最弱 -89 dBm)",
    "detail": "座位涵蓋不足,這些用戶容易速度慢或斷線。",
    "fix": "到 AP 5 涵蓋的座位區實測訊號,找出死角;必要時把備用機架在該區。若 SSID 有設最低資料速率,大量出現時先把它切回自動(UniFi → 設定 → WiFi → 該 SSID → 進階 → Minimum Data Rate Control),以免有人完全無法上網。",
    "key": "AP 5 有 # 位用戶訊號低於 -# dBm(最弱 -# dBm)"
   },
   {
    "sev": "warn",
-   "title": "AP 5 有 2 位用戶速率低於 12 Mbps",
+   "title": "AP 5 有 4 位用戶速率低於 12 Mbps",
    "detail": "連線速率偏低,通常是訊號弱或裝置較舊,會拖慢整台 AP 的空中時間。",
    "fix": "檢查這些用戶所在座位的訊號;若人數持續增加,考慮在該區補 AP。",
    "key": "AP 5 有 # 位用戶速率低於 # Mbps"
   },
   {
    "sev": "warn",
-   "title": "AP U6 Pro 有 2 位用戶速率低於 12 Mbps",
+   "title": "AP U6 Pro 有 3 位用戶速率低於 12 Mbps",
    "detail": "連線速率偏低,通常是訊號弱或裝置較舊,會拖慢整台 AP 的空中時間。",
    "fix": "檢查這些用戶所在座位的訊號;若人數持續增加,考慮在該區補 AP。",
    "key": "AP U# Pro 有 # 位用戶速率低於 # Mbps"
@@ -327,8 +320,8 @@
   "spares": 0,
   "switches": 1,
   "switches_online": 1,
-  "clients": 110,
-  "crit": 1,
+  "clients": 115,
+  "crit": 0,
   "warn": 5
  },
  "history": [
@@ -595,6 +588,24 @@
     "U6 Pro": {
      "air": 37,
      "retry": 6.4
+    }
+   }
+  },
+  {
+   "ts": "10:42",
+   "clients": 115,
+   "ap": {
+    "4": {
+     "air": 39,
+     "retry": 7.2
+    },
+    "5": {
+     "air": 22,
+     "retry": 7.4
+    },
+    "U6 Pro": {
+     "air": 45,
+     "retry": 8.8
     }
    }
   }
