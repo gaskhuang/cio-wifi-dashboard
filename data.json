@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-04 19:25:33",
+ "ts": "2026-12-04 19:28:38",
  "site": "全國資訊主管聯誼會",
  "ssids": [
   "MoDA"
@@ -8,8 +8,8 @@
   "ok": true,
   "board": "RB4011iGS+",
   "version": "6.48.4 (stable)",
-  "cpu": 2,
-  "uptime": "00:49:15",
+  "cpu": 1,
+  "uptime": "00:52:19",
   "cpu_temp": 37,
   "psu_fail": [],
   "wan_name": "HiNet(pppoe-out1)",
@@ -30,14 +30,14 @@
     "active": false
    }
   ],
-  "down_mbps": 0.01,
-  "up_mbps": 0.05,
-  "leases_bound": 24,
-  "clients": 19,
+  "down_mbps": 0.0,
+  "up_mbps": 0.01,
+  "leases_bound": 19,
+  "clients": 14,
   "infra": 5,
   "pool_range": "192.168.50.2-192.168.50.254;192.168.51.1-192.168.51.254",
   "pool_capacity": 507,
-  "pool_used_pct": 4.7
+  "pool_used_pct": 3.7
  },
  "crs": null,
  "mt_configured": true,
@@ -52,7 +52,7 @@
    "weak": 0,
    "slow": 0,
    "weakest": null,
-   "uptime": 2930,
+   "uptime": 3067,
    "clients": 0,
    "dev_clients": 0,
    "clients_6g": 0,
@@ -66,8 +66,8 @@
    "max_txpower": 26,
    "min_rssi_on": true,
    "min_rssi": -75,
-   "cpu": 0.8,
-   "mem": 38.3,
+   "cpu": 1.0,
+   "mem": 38.4,
    "airtime": 1,
    "self_use": 1,
    "interference": 0,
@@ -83,13 +83,13 @@
    "virtual": false,
    "radio": "wifi1",
    "ip": "192.168.50.251",
-   "weak": 7,
-   "slow": 3,
-   "weakest": -88,
-   "uptime": 2951,
+   "weak": 6,
+   "slow": 1,
+   "weakest": -84,
+   "uptime": 3111,
    "clients": 2,
-   "dev_clients": 10,
-   "clients_6g": 8,
+   "dev_clients": 8,
+   "clients_6g": 6,
    "channel": 44,
    "bw": 40,
    "dfs": false,
@@ -100,12 +100,12 @@
    "max_txpower": 26,
    "min_rssi_on": true,
    "min_rssi": -75,
-   "cpu": 1.9,
-   "mem": 38.8,
+   "cpu": 1.4,
+   "mem": 38.7,
    "airtime": 3,
    "self_use": 1,
    "interference": 2,
-   "tx_retry": 5.2,
+   "tx_retry": 8.3,
    "retry_ok": false,
    "up_sw": "全國資訊主管聯誼會",
    "up_port": 1,
@@ -120,7 +120,7 @@
    "weak": 0,
    "slow": 0,
    "weakest": null,
-   "uptime": 2909,
+   "uptime": 3099,
    "clients": 0,
    "dev_clients": 0,
    "clients_6g": 0,
@@ -134,11 +134,11 @@
    "max_txpower": 26,
    "min_rssi_on": true,
    "min_rssi": -75,
-   "cpu": 6.4,
-   "mem": 57.6,
-   "airtime": 9,
+   "cpu": 6.3,
+   "mem": 57.7,
+   "airtime": 8,
    "self_use": 1,
-   "interference": 8,
+   "interference": 7,
    "tx_retry": 0.0,
    "retry_ok": false,
    "up_sw": "全國資訊主管聯誼會",
@@ -154,7 +154,7 @@
    "weak": 0,
    "slow": 0,
    "weakest": null,
-   "uptime": 2917,
+   "uptime": 3092,
    "clients": 0,
    "dev_clients": 0,
    "clients_6g": 0,
@@ -168,7 +168,7 @@
    "max_txpower": 26,
    "min_rssi_on": true,
    "min_rssi": -75,
-   "cpu": 4.3,
+   "cpu": 4.5,
    "mem": 57.4,
    "airtime": 2,
    "self_use": 1,
@@ -188,7 +188,7 @@
    "weak": 0,
    "slow": 0,
    "weakest": null,
-   "uptime": 2951,
+   "uptime": 3076,
    "clients": 0,
    "dev_clients": 0,
    "clients_6g": 0,
@@ -202,11 +202,11 @@
    "max_txpower": 26,
    "min_rssi_on": true,
    "min_rssi": -75,
-   "cpu": 5.6,
+   "cpu": 5.5,
    "mem": 57.7,
-   "airtime": 9,
-   "self_use": 0,
-   "interference": 9,
+   "airtime": 11,
+   "self_use": 1,
+   "interference": 10,
    "tx_retry": 0.0,
    "retry_ok": false,
    "up_sw": "全國資訊主管聯誼會",
@@ -224,7 +224,7 @@
    "model": "Alta · 6/18 埠使用中",
    "online": true,
    "at_venue": true,
-   "poe_used": 36.2,
+   "poe_used": 37.0,
    "poe_budget": null,
    "poe_budget_est": false,
    "poe_pct": null,
@@ -237,7 +237,7 @@
      "up": true,
      "speed": 1000,
      "poe": true,
-     "poe_w": 7.7
+     "poe_w": 7.6
     },
     {
      "idx": 2,
@@ -246,7 +246,7 @@
      "up": true,
      "speed": 1000,
      "poe": true,
-     "poe_w": 7.1
+     "poe_w": 6.9
     },
     {
      "idx": 3,
@@ -255,7 +255,7 @@
      "up": true,
      "speed": 1000,
      "poe": true,
-     "poe_w": 7.7
+     "poe_w": 7.9
     },
     {
      "idx": 4,
@@ -264,7 +264,7 @@
      "up": true,
      "speed": 1000,
      "poe": true,
-     "poe_w": 6.7
+     "poe_w": 7.9
     },
     {
      "idx": 5,
@@ -273,7 +273,7 @@
      "up": true,
      "speed": 1000,
      "poe": true,
-     "poe_w": 7
+     "poe_w": 6.7
     },
     {
      "idx": 16,
@@ -290,17 +290,10 @@
  "issues": [
   {
    "sev": "warn",
-   "title": "AP 5 有 7 位用戶訊號低於 -75 dBm(最弱 -88 dBm)",
+   "title": "AP 5 有 6 位用戶訊號低於 -75 dBm(最弱 -84 dBm)",
    "detail": "座位涵蓋不足,這些用戶容易速度慢或斷線。",
    "fix": "到 AP 5 涵蓋的座位區實測訊號,找出死角;必要時把備用機架在該區。若 SSID 有設最低資料速率,大量出現時先把它切回自動(UniFi → 設定 → WiFi → 該 SSID → 進階 → Minimum Data Rate Control),以免有人完全無法上網。",
    "key": "AP 5 有 # 位用戶訊號低於 -# dBm(最弱 -# dBm)"
-  },
-  {
-   "sev": "warn",
-   "title": "AP 5 有 3 位用戶速率低於 12 Mbps",
-   "detail": "連線速率偏低,通常是訊號弱或裝置較舊,會拖慢整台 AP 的空中時間。",
-   "fix": "檢查這些用戶所在座位的訊號;若人數持續增加,考慮在該區補 AP。",
-   "key": "AP 5 有 # 位用戶速率低於 # Mbps"
   }
  ],
  "summary": {
@@ -309,29 +302,11 @@
   "spares": 0,
   "switches": 1,
   "switches_online": 1,
-  "clients": 10,
+  "clients": 8,
   "crit": 0,
-  "warn": 2
+  "warn": 1
  },
  "history": [
-  {
-   "ts": "12:02",
-   "clients": 166,
-   "ap": {
-    "4": {
-     "air": 47,
-     "retry": 6.2
-    },
-    "5": {
-     "air": 7,
-     "retry": 39.3
-    },
-    "U6 Pro": {
-     "air": 20,
-     "retry": 8.6
-    }
-   }
-  },
   {
    "ts": "12:05",
    "clients": 173,
@@ -2863,6 +2838,24 @@
     },
     "U6 Pro": {
      "air": 9,
+     "retry": 0.0
+    }
+   }
+  },
+  {
+   "ts": "19:28",
+   "clients": 8,
+   "ap": {
+    "4": {
+     "air": 1,
+     "retry": 0.0
+    },
+    "5": {
+     "air": 3,
+     "retry": 8.3
+    },
+    "U6 Pro": {
+     "air": 11,
      "retry": 0.0
     }
    }
