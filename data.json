@@ -1,13 +1,13 @@
 {
- "ts": "2026-12-05 00:09:15",
+ "ts": "2026-12-05 00:12:20",
  "site": "全國資訊主管聯誼會",
  "ssids": [],
  "mikrotik": {
   "ok": true,
   "board": "RB4011iGS+",
   "version": "6.48.4 (stable)",
-  "cpu": 0,
-  "uptime": "05:32:56",
+  "cpu": 2,
+  "uptime": "05:36:01",
   "cpu_temp": 39,
   "psu_fail": [],
   "wan_name": "HiNet(pppoe-out1)",
@@ -28,8 +28,8 @@
     "active": false
    }
   ],
-  "down_mbps": 0.04,
-  "up_mbps": 0.03,
+  "down_mbps": 0.0,
+  "up_mbps": 0.01,
   "leases_bound": 6,
   "clients": 1,
   "infra": 5,
@@ -50,7 +50,7 @@
    "weak": 0,
    "slow": 0,
    "weakest": null,
-   "uptime": 19952,
+   "uptime": 20112,
    "clients": 0,
    "dev_clients": 0,
    "clients_6g": 0,
@@ -64,8 +64,8 @@
    "max_txpower": 26,
    "min_rssi_on": true,
    "min_rssi": -75,
-   "cpu": 0.7,
-   "mem": 38.5,
+   "cpu": 0.8,
+   "mem": 38.6,
    "airtime": 1,
    "self_use": 1,
    "interference": 0,
@@ -84,7 +84,7 @@
    "weak": 0,
    "slow": 0,
    "weakest": null,
-   "uptime": 19913,
+   "uptime": 20158,
    "clients": 0,
    "dev_clients": 0,
    "clients_6g": 0,
@@ -99,7 +99,7 @@
    "min_rssi_on": true,
    "min_rssi": -75,
    "cpu": 0.9,
-   "mem": 38.7,
+   "mem": 38.6,
    "airtime": 1,
    "self_use": 1,
    "interference": 0,
@@ -118,7 +118,7 @@
    "weak": 0,
    "slow": 0,
    "weakest": null,
-   "uptime": 19916,
+   "uptime": 20127,
    "clients": 0,
    "dev_clients": 0,
    "clients_6g": 0,
@@ -132,11 +132,11 @@
    "max_txpower": 26,
    "min_rssi_on": true,
    "min_rssi": -75,
-   "cpu": 6.4,
-   "mem": 58.0,
-   "airtime": 6,
+   "cpu": 6.9,
+   "mem": 57.9,
+   "airtime": 7,
    "self_use": 1,
-   "interference": 5,
+   "interference": 6,
    "tx_retry": 0.0,
    "retry_ok": false,
    "up_sw": "全國資訊主管聯誼會",
@@ -152,7 +152,7 @@
    "weak": 0,
    "slow": 0,
    "weakest": null,
-   "uptime": 19898,
+   "uptime": 20126,
    "clients": 0,
    "dev_clients": 0,
    "clients_6g": 0,
@@ -167,7 +167,7 @@
    "min_rssi_on": true,
    "min_rssi": -75,
    "cpu": 4.6,
-   "mem": 57.7,
+   "mem": 57.8,
    "airtime": 2,
    "self_use": 1,
    "interference": 1,
@@ -186,7 +186,7 @@
    "weak": 0,
    "slow": 0,
    "weakest": null,
-   "uptime": 19969,
+   "uptime": 20133,
    "clients": 0,
    "dev_clients": 0,
    "clients_6g": 0,
@@ -222,7 +222,7 @@
    "model": "Alta · 6/18 埠使用中",
    "online": true,
    "at_venue": true,
-   "poe_used": 36.3,
+   "poe_used": 35.9,
    "poe_budget": null,
    "poe_budget_est": false,
    "poe_pct": null,
@@ -235,7 +235,7 @@
      "up": true,
      "speed": 1000,
      "poe": true,
-     "poe_w": 7.7
+     "poe_w": 7.6
     },
     {
      "idx": 2,
@@ -244,7 +244,7 @@
      "up": true,
      "speed": 1000,
      "poe": true,
-     "poe_w": 7.1
+     "poe_w": 7
     },
     {
      "idx": 3,
@@ -253,7 +253,7 @@
      "up": true,
      "speed": 1000,
      "poe": true,
-     "poe_w": 7.9
+     "poe_w": 7.8
     },
     {
      "idx": 4,
@@ -271,7 +271,7 @@
      "up": true,
      "speed": 1000,
      "poe": true,
-     "poe_w": 6.8
+     "poe_w": 6.7
     },
     {
      "idx": 16,
@@ -297,24 +297,6 @@
   "warn": 0
  },
  "history": [
-  {
-   "ts": "16:47",
-   "clients": 145,
-   "ap": {
-    "4": {
-     "air": 11,
-     "retry": 6.0
-    },
-    "5": {
-     "air": 4,
-     "retry": 10.0
-    },
-    "U6 Pro": {
-     "air": 20,
-     "retry": 9.5
-    }
-   }
-  },
   {
    "ts": "16:50",
    "clients": 137,
@@ -2834,6 +2816,24 @@
   },
   {
    "ts": "00:09",
+   "clients": 0,
+   "ap": {
+    "4": {
+     "air": 1,
+     "retry": 0.0
+    },
+    "5": {
+     "air": 1,
+     "retry": 0.0
+    },
+    "U6 Pro": {
+     "air": 9,
+     "retry": 0.0
+    }
+   }
+  },
+  {
+   "ts": "00:12",
    "clients": 0,
    "ap": {
     "4": {
