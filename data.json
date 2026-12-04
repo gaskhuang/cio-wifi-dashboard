@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-04 17:43:28",
+ "ts": "2026-12-04 17:46:33",
  "site": "全國資訊主管聯誼會",
  "ssids": [
   "MoDA"
@@ -9,7 +9,7 @@
   "board": "RB4011iGS+",
   "version": "6.48.4 (stable)",
   "cpu": 0,
-  "uptime": "1d01:02:23",
+  "uptime": "1d01:05:28",
   "cpu_temp": 38,
   "psu_fail": [],
   "wan_name": "HiNet(pppoe-out1)",
@@ -30,14 +30,14 @@
     "active": false
    }
   ],
-  "down_mbps": 0.07,
-  "up_mbps": 0.09,
-  "leases_bound": 11,
-  "clients": 6,
+  "down_mbps": 0.63,
+  "up_mbps": 0.69,
+  "leases_bound": 12,
+  "clients": 7,
   "infra": 5,
   "pool_range": "192.168.50.2-192.168.50.254;192.168.51.1-192.168.51.254",
   "pool_capacity": 507,
-  "pool_used_pct": 2.2
+  "pool_used_pct": 2.4
  },
  "crs": null,
  "mt_configured": true,
@@ -52,7 +52,7 @@
    "weak": 0,
    "slow": 0,
    "weakest": null,
-   "uptime": 52825,
+   "uptime": 53061,
    "clients": 0,
    "dev_clients": 0,
    "clients_6g": 0,
@@ -68,9 +68,9 @@
    "min_rssi": -75,
    "cpu": 0.6,
    "mem": 39.7,
-   "airtime": 1,
+   "airtime": 71,
    "self_use": 1,
-   "interference": 0,
+   "interference": 70,
    "tx_retry": 0.0,
    "retry_ok": false,
    "up_sw": "全國資訊主管聯誼會",
@@ -83,13 +83,13 @@
    "virtual": false,
    "radio": "wifi1",
    "ip": "192.168.50.251",
-   "weak": 1,
+   "weak": 2,
    "slow": 0,
-   "weakest": -79,
-   "uptime": 87611,
-   "clients": 2,
+   "weakest": -83,
+   "uptime": 87743,
+   "clients": 1,
    "dev_clients": 3,
-   "clients_6g": 1,
+   "clients_6g": 2,
    "channel": 44,
    "bw": 40,
    "dfs": false,
@@ -100,12 +100,12 @@
    "max_txpower": 26,
    "min_rssi_on": true,
    "min_rssi": -75,
-   "cpu": 1.7,
+   "cpu": 1.6,
    "mem": 39.6,
-   "airtime": 8,
-   "self_use": 5,
+   "airtime": 4,
+   "self_use": 1,
    "interference": 3,
-   "tx_retry": 11.5,
+   "tx_retry": 10.6,
    "retry_ok": false,
    "up_sw": "全國資訊主管聯誼會",
    "up_port": 1,
@@ -120,7 +120,7 @@
    "weak": 0,
    "slow": 0,
    "weakest": null,
-   "uptime": 11300,
+   "uptime": 11512,
    "clients": 0,
    "dev_clients": 0,
    "clients_6g": 0,
@@ -134,11 +134,11 @@
    "max_txpower": 26,
    "min_rssi_on": true,
    "min_rssi": -75,
-   "cpu": 6.0,
-   "mem": 59.8,
-   "airtime": 7,
+   "cpu": 6.6,
+   "mem": 59.7,
+   "airtime": 11,
    "self_use": 0,
-   "interference": 7,
+   "interference": 11,
    "tx_retry": 0.0,
    "retry_ok": false,
    "up_sw": "全國資訊主管聯誼會",
@@ -154,7 +154,7 @@
    "weak": 0,
    "slow": 0,
    "weakest": null,
-   "uptime": 87605,
+   "uptime": 87860,
    "clients": 0,
    "dev_clients": 0,
    "clients_6g": 0,
@@ -171,8 +171,8 @@
    "cpu": 4.0,
    "mem": 61.5,
    "airtime": 1,
-   "self_use": 0,
-   "interference": 1,
+   "self_use": 1,
+   "interference": 0,
    "tx_retry": 0.0,
    "retry_ok": false,
    "up_sw": "全國資訊主管聯誼會",
@@ -188,7 +188,7 @@
    "weak": 0,
    "slow": 0,
    "weakest": null,
-   "uptime": 86718,
+   "uptime": 86875,
    "clients": 0,
    "dev_clients": 0,
    "clients_6g": 0,
@@ -202,11 +202,11 @@
    "max_txpower": 26,
    "min_rssi_on": true,
    "min_rssi": -75,
-   "cpu": 5.3,
+   "cpu": 5.2,
    "mem": 61.8,
-   "airtime": 9,
-   "self_use": 1,
-   "interference": 8,
+   "airtime": 11,
+   "self_use": 0,
+   "interference": 11,
    "tx_retry": 0.0,
    "retry_ok": false,
    "up_sw": "全國資訊主管聯誼會",
@@ -224,11 +224,11 @@
    "model": "Alta · 6/18 埠使用中",
    "online": true,
    "at_venue": true,
-   "poe_used": 36.2,
+   "poe_used": 35.8,
    "poe_budget": null,
    "poe_budget_est": false,
    "poe_pct": null,
-   "temp": 37.2,
+   "temp": 37.3,
    "ports": [
     {
      "idx": 1,
@@ -237,7 +237,7 @@
      "up": true,
      "speed": 1000,
      "poe": true,
-     "poe_w": 7.7
+     "poe_w": 7.6
     },
     {
      "idx": 2,
@@ -246,7 +246,7 @@
      "up": true,
      "speed": 1000,
      "poe": true,
-     "poe_w": 7
+     "poe_w": 6.9
     },
     {
      "idx": 3,
@@ -273,7 +273,7 @@
      "up": true,
      "speed": 1000,
      "poe": true,
-     "poe_w": 6.9
+     "poe_w": 6.7
     },
     {
      "idx": 16,
@@ -287,7 +287,15 @@
    ]
   }
  ],
- "issues": [],
+ "issues": [
+  {
+   "sev": "crit",
+   "title": "AP 4 空中時間 71%(外部干擾佔 70%)",
+   "detail": "只有 1% 是自身流量,其餘為外部訊號佔用,ch64 這個頻道環境很髒。",
+   "fix": "把 AP 4 的 5GHz 頻道從 ch64 改成 ch40(目前無人使用)。 路徑:UniFi → 裝置 → AP 4 → 設定 → 無線電 → 5 GHz 頻道。",
+   "key": "AP 4 空中時間 #%(外部干擾佔 #%)"
+  }
+ ],
  "summary": {
   "online": 5,
   "offline": 0,
@@ -295,28 +303,10 @@
   "switches": 1,
   "switches_online": 1,
   "clients": 3,
-  "crit": 0,
+  "crit": 1,
   "warn": 0
  },
  "history": [
-  {
-   "ts": "10:26",
-   "clients": 112,
-   "ap": {
-    "4": {
-     "air": 8,
-     "retry": 6.6
-    },
-    "5": {
-     "air": 25,
-     "retry": 0.0
-    },
-    "U6 Pro": {
-     "air": 41,
-     "retry": 10.9
-    }
-   }
-  },
   {
    "ts": "10:26",
    "clients": 111,
@@ -2887,6 +2877,24 @@
     },
     "U6 Pro": {
      "air": 9,
+     "retry": 0.0
+    }
+   }
+  },
+  {
+   "ts": "17:46",
+   "clients": 3,
+   "ap": {
+    "4": {
+     "air": 71,
+     "retry": 0.0
+    },
+    "5": {
+     "air": 4,
+     "retry": 10.6
+    },
+    "U6 Pro": {
+     "air": 11,
      "retry": 0.0
     }
    }
