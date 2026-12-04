@@ -9,7 +9,9 @@ const host = document.createElement('div');
 host.className = 'flow3d';
 const legend = document.createElement('div');
 legend.className = 'flow3d-legend';
-legend.innerHTML = '<span><i class="up"></i>上行</span><span><i class="down"></i>下行</span><span class="hint">拖曳旋轉 · 滾輪縮放</span>';
+legend.innerHTML = '<div><span><i class="up"></i>橘色點：上行封包（用戶 → 網際網路）</span><span><i class="down"></i>藍色點：下行封包（網際網路 → 用戶）</span></div>'
+  + '<div><span>AP 外圈依人數變色：</span><span><i class="ok"></i>35 人以下</span><span><i class="warn"></i>超過 35 人</span><span><i class="crit"></i>超過 50 人</span></div>'
+  + '<div class="hint">拖曳旋轉 · 滾輪縮放</div>';
 host.appendChild(legend);
 
 function cssVar(n, fb) {
@@ -70,6 +72,15 @@ function label(html, cls) {
   d.innerHTML = html;
   return new CSS2DObject(d);
 }
+const IMG = window.FLOW_IMG || {};
+const texLoader = new THREE.TextureLoader();
+function imgSprite(src, w, h) {
+  const t = texLoader.load(src);
+  t.colorSpace = THREE.SRGBColorSpace;
+  const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: t, transparent: true }));
+  sp.scale.set(w, h, 1);
+  return sp;
+}
 const mat = (color, opts = {}) => new THREE.MeshStandardMaterial({ color, roughness: 0.55, metalness: 0.1, ...opts });
 
 // ---- 固定的設備：交換器、路由器、兩條對外線路 ----
@@ -96,8 +107,14 @@ const mtBox = new THREE.Mesh(new THREE.BoxGeometry(3, 0.42, 1.2), mat(0x6a5a78))
 mtBox.add(new THREE.LineSegments(new THREE.EdgesGeometry(mtBox.geometry), new THREE.LineBasicMaterial({ color: 0xc4b4d8 })));
 mtBox.position.copy(POS.mt);
 statics.add(mtBox);
+if (IMG.rb4011) {
+  mtBox.visible = false;
+  const rbImg = imgSprite(IMG.rb4011, 3.4, 3.4 * 177 / 285);
+  rbImg.position.copy(POS.mt).add(new THREE.Vector3(0, 0.6, 0));
+  statics.add(rbImg);
+}
 const mtLabel = label('');
-mtLabel.position.set(0, 0.8, 0);
+mtLabel.position.set(0, IMG.rb4011 ? 1.95 : 0.8, 0);
 mtBox.add(mtLabel);
 
 const cloud = new THREE.Group();
@@ -108,8 +125,13 @@ const cloud = new THREE.Group();
 });
 cloud.position.copy(POS.hinet);
 statics.add(cloud);
+if (IMG.cht) {
+  cloud.children.forEach(c => { c.visible = false; });
+  const logo = imgSprite(IMG.cht, 2.6, 2.6);
+  cloud.add(logo);
+}
 const hinetLabel = label('');
-hinetLabel.position.set(0, 1.25, 0);
+hinetLabel.position.set(0, IMG.cht ? 1.7 : 1.25, 0);
 cloud.add(hinetLabel);
 
 const g5 = new THREE.Group();
@@ -193,7 +215,7 @@ function update(D) {
     ? '<div>MikroTik RB4011</div>讀不到資料'
     : `<div>MikroTik RB4011</div>CPU <b>${mt.cpu ?? '-'}</b>% · 租約 <b>${mt.leases ?? '-'}</b>/${mt.pool ?? '-'}<br>↓ <b>${mt.down ?? '-'}</b> ↑ <b>${mt.up ?? '-'}</b> Mbps`;
   hinetLabel.element.className = 'f3l ' + (activeWan === 'hinet' ? 'on' : 'off');
-  hinetLabel.element.innerHTML = `<div>HiNet 光世代</div>${activeWan === 'hinet' ? '使用中' : (mt.hinet_up ? '待命' : '<span class="x">斷線</span>')}`;
+  hinetLabel.element.innerHTML = `<div>中華電信 HiNet</div>${activeWan === 'hinet' ? '使用中' : (mt.hinet_up ? '待命' : '<span class="x">斷線</span>')}`;
   g5Label.element.className = 'f3l ' + (activeWan === 'g5' ? 'on' : 'off');
   g5Label.element.innerHTML = `<div>5G 備援</div>${activeWan === 'g5' ? '使用中' : (mt.g5_up ? '待命' : '<span class="x">斷線</span>')}`;
 

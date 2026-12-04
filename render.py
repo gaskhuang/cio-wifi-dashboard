@@ -587,13 +587,16 @@ HTML += """
 .f3l b{font-family:"IBM Plex Mono",monospace;font-weight:600}
 .f3l.warn{border-color:var(--warn);color:var(--warn)} .f3l.crit{border-color:var(--crit);color:var(--crit)}
 .f3l.on{border-color:var(--ok);color:var(--ok)} .f3l.off{color:var(--ink3)} .f3l .x{color:var(--crit)}
-.flow3d-legend{position:absolute;left:10px;top:8px;z-index:2;font-size:12px;color:var(--ink2);display:flex;gap:14px;pointer-events:none}
+.flow3d-legend{position:absolute;left:10px;top:8px;z-index:2;font-size:12px;color:var(--ink2);display:flex;flex-direction:column;gap:3px;pointer-events:none;background:var(--panel);opacity:.92;padding:6px 9px;border:1px solid var(--line);border-radius:4px}
+.flow3d-legend div{display:flex;gap:12px;flex-wrap:wrap}
 .flow3d-legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px;vertical-align:middle}
 .flow3d-legend i.up{background:var(--warn)} .flow3d-legend i.down{background:var(--info)}
+.flow3d-legend i.ok{border:2px solid var(--ok);background:none} .flow3d-legend i.warn{border:2px solid var(--warn);background:none} .flow3d-legend i.crit{border:2px solid var(--crit);background:none}
 .flow3d-legend .hint{color:var(--ink3)}
 .flow3d-fallback{padding:40px;text-align:center;color:var(--ink3)}
 @media (max-width:640px){.flow3d-slot{height:360px}.f3l{font-size:11px}}
 </style>
+<script>window.FLOW_IMG = """ + json.dumps({k: "data:image/png;base64," + base64.b64encode(open(os.path.join(HERE, "assets", k + ".png"), "rb").read()).decode() for k in ("cht", "rb4011") if os.path.exists(os.path.join(HERE, "assets", k + ".png"))}) + """;</script>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
 <script type="module">
 """ + open(os.path.join(HERE, "flow3d.js")).read() + """
