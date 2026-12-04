@@ -18,6 +18,8 @@ PASS = os.environ.get("YC_UNIFI_PASS", "")
 MT_USER = os.environ.get("YC_NOC_USER", "")
 MT_PASS = os.environ.get("YC_NOC_PASS", "")
 MT_ENABLED = bool(MT_USER and MT_PASS)
+from mt_ssh import CCR_SSH, collect_ccr_ssh   # RB4011(RouterOS 6)沒有 REST,改走 SSH 唯讀帳號
+MT_ENABLED = MT_ENABLED or bool(CCR_SSH)
 CCR_HOSTS = [h for h in os.environ.get("YC_CCR_HOSTS",
              "http://hgk09ry2t9c.sn.mynetname.net:8089").split(",") if h]
 CRS_HOSTS = [h for h in os.environ.get("YC_CRS_HOSTS",
@@ -296,7 +298,7 @@ def main():
             infra_macs |= {p["neighbor_mac"] for p in crs["ports"] if p["neighbor_mac"]}
             infra_macs |= set(crs["macs"])
         try:
-            mt = collect_ccr(infra_macs)
+            mt = collect_ccr_ssh(infra_macs) if CCR_SSH else collect_ccr(infra_macs)
         except Exception:
             mt = None
 
