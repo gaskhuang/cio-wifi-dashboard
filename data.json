@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-04 10:01:20",
+ "ts": "2026-12-04 10:02:14",
  "site": "全國資訊主管聯誼會",
  "ssids": [
   "MoDA"
@@ -82,23 +82,23 @@
    "weak": 0,
    "slow": 0,
    "weakest": null,
-   "uptime": 56590,
+   "uptime": 56660,
    "clients": 0,
-   "channel": 0,
-   "bw": "40",
+   "channel": 161,
+   "bw": 40,
    "dfs": false,
    "cfg_channel": 0,
-   "radio_state": "INIT",
-   "tx_power": 0,
+   "radio_state": "RUN",
+   "tx_power": 24,
    "tx_power_mode": "?",
    "max_txpower": 26,
    "min_rssi_on": false,
    "min_rssi": null,
-   "cpu": 0.0,
-   "mem": 43.8,
-   "airtime": 0,
-   "self_use": 0,
-   "interference": 0,
+   "cpu": 7.8,
+   "mem": 43.4,
+   "airtime": 29,
+   "self_use": 23,
+   "interference": 6,
    "tx_retry": 0.0,
    "retry_ok": false,
    "up_sw": null,
@@ -175,6 +175,13 @@
  "switches": [],
  "issues": [
   {
+   "sev": "crit",
+   "title": "頻道 161 撞頻:AP U6 Pro 與 AP U6 Pro",
+   "detail": "共用 ch161,彼此同頻干擾。AP U6 Pro 目前 0 人,是影響最小的搬移對象。",
+   "fix": "把 AP U6 Pro 的 5GHz 頻道從 ch161 改成 ch36(目前無人使用)。 路徑:UniFi → 裝置 → AP U6 Pro → 設定 → 無線電 → 5 GHz 頻道。",
+   "key": "頻道 # 撞頻:AP U# Pro 與 AP U# Pro"
+  },
+  {
    "sev": "warn",
    "title": "AP 4 空中時間 58%(自身流量佔 53%)",
    "detail": "39 位用戶掛在這台,53% 是自己的傳輸、只有 5% 是外部干擾。與會者坐定不移動,代表人就是集中在這台涵蓋的座位區,換頻道與降功率都沒有幫助。",
@@ -224,7 +231,7 @@
   "switches": 0,
   "switches_online": 0,
   "clients": 112,
-  "crit": 0,
+  "crit": 1,
   "warn": 6
  },
  "history": [
@@ -245,6 +252,33 @@
      "retry": 0.0
     }
    }
+  },
+  {
+   "ts": "10:02",
+   "clients": 112,
+   "ap": {
+    "4": {
+     "air": 58,
+     "retry": 0.0
+    },
+    "5": {
+     "air": 33,
+     "retry": 0.0
+    },
+    "U6 Pro": {
+     "air": 36,
+     "retry": 0.0
+    }
+   }
   }
- ]
+ ],
+ "optimize": {
+  "mode": "observe",
+  "watching": 0,
+  "gave_up": 0,
+  "recent": [],
+  "persistent_count": 0,
+  "persistent_by_ap": {},
+  "persistent": []
+ }
 }

@@ -179,15 +179,15 @@ h2{font-size:12px;font-weight:600;letter-spacing:.1em;color:var(--ink3);
 <div class="wrap">
   <div class="top">
     <h1><span>網路戰情室</span><span class="site">全國資訊主管聯誼會 · SSID MoDA</span></h1>
-    <div class="stamp">資料時間 <b>2026-12-04 10:01:20</b> · 每 3 分鐘更新 · <span id="live">自動重新整理</span></div>
+    <div class="stamp">資料時間 <b>2026-12-04 10:02:14</b> · 每 3 分鐘更新 · <span id="live">自動重新整理</span></div>
   </div>
 
-  <div class="verdict warn">
-    <span class="vtxt">6 項需要留意</span>
+  <div class="verdict crit">
+    <span class="vtxt">1 項需要立即處理</span>
     <div class="kpis">
       <div class="kpi"><b>5</b><span>線上 AP</span></div>
       <div class="kpi"><b>112</b><span>連線用戶</span></div>
-      <div class="kpi"><b class="" style="color:inherit">0</b><span>嚴重</span></div>
+      <div class="kpi"><b class="crit" style="color:var(--crit)">1</b><span>嚴重</span></div>
       <div class="kpi"><b style="color:var(--warn)">6</b><span>警告</span></div>
       <div class="kpi"><b>0<i style="font-size:.6em;font-style:normal;opacity:.6">/0</i></b><span>交換器</span></div>
       <div class="kpi"><b>0</b><span>備用機</span></div>
@@ -273,22 +273,22 @@ h2{font-size:12px;font-weight:600;letter-spacing:.1em;color:var(--ink3);
       <header class="ap-h">
         <div class="ap-id">AP <b>U6 Pro</b></div>
         <div class="ap-tags">
-          <span class="tag">ch 0 · 40MHz</span>
+          <span class="tag">ch 161 · 40MHz</span>
           <span class="tag">0 人</span>
         </div>
       </header>
       <div class="meters">
         <div class="m">
       <div class="m-top"><span class="m-lab">總空中時間</span>
-        <span class="m-val ok">0<span class="m-u">%</span></span></div>
-      <div class="track"><i class="fill ok" style="width:0%"></i>
+        <span class="m-val ok">29<span class="m-u">%</span></span></div>
+      <div class="track"><i class="fill ok" style="width:29%"></i>
         <u class="tick" style="left:50%"></u><u class="tick" style="left:70%"></u></div>
-      <div class="m-note">自身 0% · 他源 0%</div>
+      <div class="m-note">自身 23% · 他源 6%</div>
     </div>
         <div class="m">
       <div class="m-top"><span class="m-lab">他源干擾</span>
-        <span class="m-val ok">0<span class="m-u">%</span></span></div>
-      <div class="track"><i class="fill ok" style="width:0%"></i>
+        <span class="m-val ok">6<span class="m-u">%</span></span></div>
+      <div class="track"><i class="fill ok" style="width:6%"></i>
         <u class="tick" style="left:25%"></u><u class="tick" style="left:40%"></u></div>
       
     </div>
@@ -296,10 +296,10 @@ h2{font-size:12px;font-weight:600;letter-spacing:.1em;color:var(--ink3);
       </div>
       <div class="sparkwrap"><span class="sp-lab">空中時間趨勢</span><div class="spark-empty">趨勢資料累積中</div></div>
       <dl class="facts">
-        <div><dt>發射功率</dt><dd>0 dBm <span class="sub">?</span></dd></div>
-        <div><dt>CPU</dt><dd class="ok">0%</dd></div>
-        <div><dt>記憶體</dt><dd class="ok">44%</dd></div>
-        <div><dt>運作時間</dt><dd>15時43分</dd></div>
+        <div><dt>發射功率</dt><dd>24 dBm <span class="sub">?</span></dd></div>
+        <div><dt>CPU</dt><dd class="ok">8%</dd></div>
+        <div><dt>記憶體</dt><dd class="ok">43%</dd></div>
+        <div><dt>運作時間</dt><dd>15時44分</dd></div>
         <div><dt>IP</dt><dd class="mono">192.168.50.245</dd></div>
         <div><dt>Min RSSI</dt><dd>未啟用</dd></div>
       </dl>
@@ -386,10 +386,17 @@ h2{font-size:12px;font-weight:600;letter-spacing:.1em;color:var(--ink3);
     </article></div>
 
   <h2>連線優化</h2>
-  <p class="allclear">連線優化尚未啟用。</p>
+  <div class="swpoe"><span>模式</span><b>觀察模式(只記錄,不踢)</b>
+      <span>連續 3 分鐘以上連線不佳 0 台</span></div>
+      <div class="scroll"><table class="ref"><thead><tr><th>時間</th><th>AP</th><th>裝置</th><th>原因</th><th>持續</th><th>動作</th></tr></thead>
+      <tbody><tr><td colspan="6">目前沒有需要重新連線的裝置</td></tr></tbody></table></div>
 
   <h2>需要調整的項目</h2>
-  <ol class="isslist"><li class="iss warn">
+  <ol class="isslist"><li class="iss crit">
+        <div class="iss-h"><span class="pill crit">嚴重</span>
+          <h3>頻道 161 撞頻:AP U6 Pro 與 AP U6 Pro</h3></div>
+        <p class="iss-d">共用 ch161,彼此同頻干擾。AP U6 Pro 目前 0 人,是影響最小的搬移對象。</p>
+        <p class="iss-f"><span>建議</span>把 AP U6 Pro 的 5GHz 頻道從 ch161 改成 ch36(目前無人使用)。 路徑:UniFi → 裝置 → AP U6 Pro → 設定 → 無線電 → 5 GHz 頻道。</p></li><li class="iss warn">
         <div class="iss-h"><span class="pill warn">警告</span>
           <h3>AP 4 空中時間 58%(自身流量佔 53%)</h3></div>
         <p class="iss-d">39 位用戶掛在這台,53% 是自己的傳輸、只有 5% 是外部干擾。與會者坐定不移動,代表人就是集中在這台涵蓋的座位區,換頻道與降功率都沒有幫助。</p>
