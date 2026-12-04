@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-05 04:06:38",
+ "ts": "2026-12-05 04:09:43",
  "site": "全國資訊主管聯誼會",
  "ssids": [],
  "mikrotik": {
@@ -7,7 +7,7 @@
   "board": "RB4011iGS+",
   "version": "6.48.4 (stable)",
   "cpu": 0,
-  "uptime": "09:30:20",
+  "uptime": "09:33:25",
   "cpu_temp": 40,
   "psu_fail": [],
   "wan_name": "HiNet(pppoe-out1)",
@@ -28,7 +28,7 @@
     "active": false
    }
   ],
-  "down_mbps": 0.0,
+  "down_mbps": 0.01,
   "up_mbps": 0.01,
   "leases_bound": 6,
   "clients": 1,
@@ -50,7 +50,7 @@
    "weak": 0,
    "slow": 0,
    "weakest": null,
-   "uptime": 34208,
+   "uptime": 34338,
    "clients": 0,
    "dev_clients": 0,
    "clients_6g": 0,
@@ -84,7 +84,7 @@
    "weak": 0,
    "slow": 0,
    "weakest": null,
-   "uptime": 34212,
+   "uptime": 34406,
    "clients": 0,
    "dev_clients": 0,
    "clients_6g": 0,
@@ -98,8 +98,8 @@
    "max_txpower": 26,
    "min_rssi_on": true,
    "min_rssi": -75,
-   "cpu": 0.7,
-   "mem": 38.7,
+   "cpu": 0.8,
+   "mem": 38.6,
    "airtime": 1,
    "self_use": 1,
    "interference": 0,
@@ -118,7 +118,7 @@
    "weak": 0,
    "slow": 0,
    "weakest": null,
-   "uptime": 34197,
+   "uptime": 34337,
    "clients": 0,
    "dev_clients": 0,
    "clients_6g": 0,
@@ -132,11 +132,11 @@
    "max_txpower": 26,
    "min_rssi_on": true,
    "min_rssi": -75,
-   "cpu": 7.2,
+   "cpu": 6.8,
    "mem": 57.9,
-   "airtime": 6,
-   "self_use": 1,
-   "interference": 5,
+   "airtime": 9,
+   "self_use": 0,
+   "interference": 9,
    "tx_retry": 0.0,
    "retry_ok": false,
    "up_sw": "全國資訊主管聯誼會",
@@ -152,7 +152,7 @@
    "weak": 0,
    "slow": 0,
    "weakest": null,
-   "uptime": 34166,
+   "uptime": 34389,
    "clients": 0,
    "dev_clients": 0,
    "clients_6g": 0,
@@ -169,8 +169,8 @@
    "cpu": 4.4,
    "mem": 57.8,
    "airtime": 1,
-   "self_use": 1,
-   "interference": 0,
+   "self_use": 0,
+   "interference": 1,
    "tx_retry": 0.0,
    "retry_ok": false,
    "up_sw": "全國資訊主管聯誼會",
@@ -186,7 +186,7 @@
    "weak": 0,
    "slow": 0,
    "weakest": null,
-   "uptime": 34153,
+   "uptime": 34349,
    "clients": 0,
    "dev_clients": 0,
    "clients_6g": 0,
@@ -200,11 +200,11 @@
    "max_txpower": 26,
    "min_rssi_on": true,
    "min_rssi": -75,
-   "cpu": 4.9,
+   "cpu": 5.1,
    "mem": 57.8,
    "airtime": 9,
-   "self_use": 0,
-   "interference": 9,
+   "self_use": 1,
+   "interference": 8,
    "tx_retry": 0.0,
    "retry_ok": false,
    "up_sw": "全國資訊主管聯誼會",
@@ -222,11 +222,11 @@
    "model": "Alta · 6/18 埠使用中",
    "online": true,
    "at_venue": true,
-   "poe_used": 37.2,
+   "poe_used": 36.3,
    "poe_budget": null,
    "poe_budget_est": false,
    "poe_pct": null,
-   "temp": 40.5,
+   "temp": 40.3,
    "ports": [
     {
      "idx": 1,
@@ -235,7 +235,7 @@
      "up": true,
      "speed": 1000,
      "poe": true,
-     "poe_w": 8.6
+     "poe_w": 7.7
     },
     {
      "idx": 2,
@@ -253,7 +253,7 @@
      "up": true,
      "speed": 1000,
      "poe": true,
-     "poe_w": 7.9
+     "poe_w": 8
     },
     {
      "idx": 4,
@@ -262,7 +262,7 @@
      "up": true,
      "speed": 1000,
      "poe": true,
-     "poe_w": 6.9
+     "poe_w": 6.8
     },
     {
      "idx": 5,
@@ -297,24 +297,6 @@
   "warn": 0
  },
  "history": [
-  {
-   "ts": "20:45",
-   "clients": 0,
-   "ap": {
-    "4": {
-     "air": 1,
-     "retry": 0.0
-    },
-    "5": {
-     "air": 3,
-     "retry": 0.0
-    },
-    "U6 Pro": {
-     "air": 9,
-     "retry": 0.0
-    }
-   }
-  },
   {
    "ts": "20:48",
    "clients": 0,
@@ -2873,6 +2855,24 @@
   },
   {
    "ts": "04:06",
+   "clients": 0,
+   "ap": {
+    "4": {
+     "air": 1,
+     "retry": 0.0
+    },
+    "5": {
+     "air": 1,
+     "retry": 0.0
+    },
+    "U6 Pro": {
+     "air": 9,
+     "retry": 0.0
+    }
+   }
+  },
+  {
+   "ts": "04:09",
    "clients": 0,
    "ap": {
     "4": {
