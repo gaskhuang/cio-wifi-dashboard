@@ -1,106 +1,347 @@
 {
- "ts": "2026-12-04 18:36:11",
+ "ts": "2026-12-04 18:39:17",
  "site": "全國資訊主管聯誼會",
- "ssids": [],
- "mikrotik": null,
+ "ssids": [
+  "MoDA"
+ ],
+ "mikrotik": {
+  "ok": true,
+  "board": "RB4011iGS+",
+  "version": "6.48.4 (stable)",
+  "cpu": 1,
+  "uptime": "00:02:58",
+  "cpu_temp": 33,
+  "psu_fail": [],
+  "wan_name": "HiNet(pppoe-out1)",
+  "wan_running": true,
+  "wan_members": [
+   "pppoe-out1",
+   "ether2"
+  ],
+  "wans": [
+   {
+    "name": "HiNet(pppoe-out1)",
+    "running": true,
+    "active": true
+   },
+   {
+    "name": "5G(ether2)",
+    "running": true,
+    "active": false
+   }
+  ],
+  "down_mbps": 0.04,
+  "up_mbps": 0.06,
+  "leases_bound": 35,
+  "clients": 30,
+  "infra": 5,
+  "pool_range": "192.168.50.2-192.168.50.254;192.168.51.1-192.168.51.254",
+  "pool_capacity": 507,
+  "pool_used_pct": 6.9
+ },
  "crs": null,
  "mt_configured": true,
  "crs_configured": false,
- "aps": [],
- "offline": [
+ "aps": [
   {
    "name": "4",
-   "mac": "8c:ed:e1:90:df:40",
+   "device": "4",
+   "virtual": false,
+   "radio": "wifi1",
    "ip": "192.168.50.246",
-   "at_venue": true
+   "weak": 0,
+   "slow": 0,
+   "weakest": null,
+   "uptime": 178,
+   "clients": 0,
+   "dev_clients": 0,
+   "clients_6g": 0,
+   "channel": 64,
+   "bw": 40,
+   "dfs": true,
+   "cfg_channel": 64,
+   "radio_state": "RUN",
+   "tx_power": 18,
+   "tx_power_mode": "custom",
+   "max_txpower": 26,
+   "min_rssi_on": true,
+   "min_rssi": -75,
+   "cpu": 0.8,
+   "mem": 37.5,
+   "airtime": 1,
+   "self_use": 1,
+   "interference": 0,
+   "tx_retry": 0.0,
+   "retry_ok": false,
+   "up_sw": "全國資訊主管聯誼會",
+   "up_port": 3,
+   "up_speed": 1000
   },
   {
    "name": "5",
-   "mac": "8c:ed:e1:90:91:94",
+   "device": "5",
+   "virtual": false,
+   "radio": "wifi1",
    "ip": "192.168.50.251",
-   "at_venue": true
-  }
- ],
- "spares": [
+   "weak": 5,
+   "slow": 0,
+   "weakest": -85,
+   "uptime": 131,
+   "clients": 1,
+   "dev_clients": 8,
+   "clients_6g": 7,
+   "channel": 44,
+   "bw": 40,
+   "dfs": false,
+   "cfg_channel": 44,
+   "radio_state": "RUN",
+   "tx_power": 26,
+   "tx_power_mode": "auto",
+   "max_txpower": 26,
+   "min_rssi_on": true,
+   "min_rssi": -75,
+   "cpu": 5.5,
+   "mem": 37.7,
+   "airtime": 4,
+   "self_use": 1,
+   "interference": 3,
+   "tx_retry": 0.0,
+   "retry_ok": false,
+   "up_sw": "全國資訊主管聯誼會",
+   "up_port": 1,
+   "up_speed": 1000
+  },
   {
    "name": "U6 Pro",
-   "mac": "74:fa:29:70:6a:6d",
+   "device": "U6 Pro",
+   "virtual": false,
+   "radio": "wifi1",
    "ip": "192.168.50.245",
-   "at_venue": true
+   "weak": 0,
+   "slow": 0,
+   "weakest": null,
+   "uptime": 151,
+   "clients": 0,
+   "dev_clients": 0,
+   "clients_6g": 0,
+   "channel": 36,
+   "bw": 40,
+   "dfs": false,
+   "cfg_channel": 36,
+   "radio_state": "RUN",
+   "tx_power": 26,
+   "tx_power_mode": "high",
+   "max_txpower": 26,
+   "min_rssi_on": true,
+   "min_rssi": -75,
+   "cpu": 11.4,
+   "mem": 57.0,
+   "airtime": 9,
+   "self_use": 1,
+   "interference": 8,
+   "tx_retry": 0.0,
+   "retry_ok": false,
+   "up_sw": "全國資訊主管聯誼會",
+   "up_port": 4,
+   "up_speed": 1000
   },
   {
    "name": "U6 Pro",
-   "mac": "74:fa:29:70:69:65",
+   "device": "U6 Pro",
+   "virtual": false,
+   "radio": "wifi1",
    "ip": "192.168.50.252",
-   "at_venue": true
+   "weak": 0,
+   "slow": 0,
+   "weakest": null,
+   "uptime": 125,
+   "clients": 0,
+   "dev_clients": 0,
+   "clients_6g": 0,
+   "channel": 140,
+   "bw": 40,
+   "dfs": true,
+   "cfg_channel": 140,
+   "radio_state": "RUN",
+   "tx_power": 24,
+   "tx_power_mode": "high",
+   "max_txpower": 26,
+   "min_rssi_on": true,
+   "min_rssi": -75,
+   "cpu": 8.2,
+   "mem": 56.9,
+   "airtime": 3,
+   "self_use": 1,
+   "interference": 2,
+   "tx_retry": 0.0,
+   "retry_ok": false,
+   "up_sw": "全國資訊主管聯誼會",
+   "up_port": 2,
+   "up_speed": 1000
   },
   {
    "name": "U6 Pro",
-   "mac": "74:fa:29:70:65:01",
+   "device": "U6 Pro",
+   "virtual": false,
+   "radio": "wifi1",
    "ip": "192.168.50.250",
-   "at_venue": true
+   "weak": 0,
+   "slow": 0,
+   "weakest": null,
+   "uptime": 125,
+   "clients": 0,
+   "dev_clients": 0,
+   "clients_6g": 0,
+   "channel": 161,
+   "bw": 40,
+   "dfs": false,
+   "cfg_channel": 161,
+   "radio_state": "RUN",
+   "tx_power": 26,
+   "tx_power_mode": "?",
+   "max_txpower": 26,
+   "min_rssi_on": true,
+   "min_rssi": -75,
+   "cpu": 10.5,
+   "mem": 56.8,
+   "airtime": 9,
+   "self_use": 0,
+   "interference": 9,
+   "tx_retry": 0.0,
+   "retry_ok": false,
+   "up_sw": "全國資訊主管聯誼會",
+   "up_port": 5,
+   "up_speed": 1000
   }
  ],
- "switches": [],
+ "offline": [],
+ "spares": [],
+ "switches": [
+  {
+   "name": "全國資訊主管聯誼會",
+   "mac": "bcb92380507c",
+   "ip": "192.168.50.253",
+   "model": "Alta · 6/18 埠使用中",
+   "online": true,
+   "at_venue": true,
+   "poe_used": 36.4,
+   "poe_budget": null,
+   "poe_budget_est": false,
+   "poe_pct": null,
+   "temp": 33.3,
+   "ports": [
+    {
+     "idx": 1,
+     "ap": "5",
+     "label": "5",
+     "up": true,
+     "speed": 1000,
+     "poe": true,
+     "poe_w": 8
+    },
+    {
+     "idx": 2,
+     "ap": "U6 Pro",
+     "label": "U6-Pro",
+     "up": true,
+     "speed": 1000,
+     "poe": true,
+     "poe_w": 7.4
+    },
+    {
+     "idx": 3,
+     "ap": "4",
+     "label": "4",
+     "up": true,
+     "speed": 1000,
+     "poe": true,
+     "poe_w": 7.6
+    },
+    {
+     "idx": 4,
+     "ap": "U6 Pro",
+     "label": "U6Pro",
+     "up": true,
+     "speed": 1000,
+     "poe": true,
+     "poe_w": 6.7
+    },
+    {
+     "idx": 5,
+     "ap": "U6 Pro",
+     "label": "U6-Pro",
+     "up": true,
+     "speed": 1000,
+     "poe": true,
+     "poe_w": 6.7
+    },
+    {
+     "idx": 16,
+     "ap": null,
+     "label": "全國總會IT(上行)",
+     "up": true,
+     "speed": 1000,
+     "poe": false,
+     "poe_w": null
+    }
+   ]
+  }
+ ],
  "issues": [
   {
-   "sev": "crit",
-   "title": "AP 4 離線",
-   "detail": "現役機 192.168.50.246 失聯,該區域目前沒有訊號涵蓋。",
-   "fix": "1) 檢查該台接的 PoE switch 埠是否供電、網路線是否鬆脫。 2) 若確認硬體故障,拿備用機更換(備用機已在控制器中,接上後改名為 4 即可套用相同設定)。",
-   "key": "AP 4 離線"
-  },
-  {
-   "sev": "crit",
-   "title": "AP 5 離線",
-   "detail": "現役機 192.168.50.251 失聯,該區域目前沒有訊號涵蓋。",
-   "fix": "1) 檢查該台接的 PoE switch 埠是否供電、網路線是否鬆脫。 2) 若確認硬體故障,拿備用機更換(備用機已在控制器中,接上後改名為 5 即可套用相同設定)。",
-   "key": "AP 5 離線"
-  },
-  {
-   "sev": "crit",
-   "title": "MikroTik RB4011 無法連線",
-   "detail": "路由器 REST API 沒有回應,DHCP 與對外頻寬狀態無法取得。",
-   "fix": "確認路由器是否斷電、對外線路是否中斷。若現場網路正常,多半是 DDNS 還沒更新到新位址:在 RB4011 上執行 /ip cloud force-update。",
-   "key": "ccr_down"
-  },
-  {
    "sev": "warn",
-   "title": "Alta 交換器資料讀不到",
-   "detail": "alta_watch.js 沒有在跑,或超過 3 分鐘沒更新;交換器與 PoE 狀態暫時無法顯示。",
-   "fix": "在 Mac mini 執行 screen -ls 確認 cio-alta 還在,並看 ~/cio-wifi-dashboard/alta.log。",
-   "key": "alta_stale"
+   "title": "AP 5 有 5 位用戶訊號低於 -75 dBm(最弱 -85 dBm)",
+   "detail": "座位涵蓋不足,這些用戶容易速度慢或斷線。",
+   "fix": "到 AP 5 涵蓋的座位區實測訊號,找出死角;必要時把備用機架在該區。若 SSID 有設最低資料速率,大量出現時先把它切回自動(UniFi → 設定 → WiFi → 該 SSID → 進階 → Minimum Data Rate Control),以免有人完全無法上網。",
+   "key": "AP 5 有 # 位用戶訊號低於 -# dBm(最弱 -# dBm)"
+  },
+  {
+   "sev": "info",
+   "title": "AP 4 剛重開機(2 分鐘前)",
+   "detail": "剛套用設定變更會重啟屬正常;若無人調整則是異常重啟。",
+   "fix": "若近期沒有改過設定,到 UniFi → 裝置 → AP 4 → 洞察 查看重啟原因,並確認 PoE 供電是否穩定。",
+   "key": "AP 4 剛重開機(# 分鐘前)"
+  },
+  {
+   "sev": "info",
+   "title": "AP 5 剛重開機(2 分鐘前)",
+   "detail": "剛套用設定變更會重啟屬正常;若無人調整則是異常重啟。",
+   "fix": "若近期沒有改過設定,到 UniFi → 裝置 → AP 5 → 洞察 查看重啟原因,並確認 PoE 供電是否穩定。",
+   "key": "AP 5 剛重開機(# 分鐘前)"
+  },
+  {
+   "sev": "info",
+   "title": "AP U6 Pro 剛重開機(2 分鐘前)",
+   "detail": "剛套用設定變更會重啟屬正常;若無人調整則是異常重啟。",
+   "fix": "若近期沒有改過設定,到 UniFi → 裝置 → AP U6 Pro → 洞察 查看重啟原因,並確認 PoE 供電是否穩定。",
+   "key": "AP U# Pro 剛重開機(# 分鐘前)"
+  },
+  {
+   "sev": "info",
+   "title": "AP U6 Pro 剛重開機(2 分鐘前)",
+   "detail": "剛套用設定變更會重啟屬正常;若無人調整則是異常重啟。",
+   "fix": "若近期沒有改過設定,到 UniFi → 裝置 → AP U6 Pro → 洞察 查看重啟原因,並確認 PoE 供電是否穩定。",
+   "key": "AP U# Pro 剛重開機(# 分鐘前)"
+  },
+  {
+   "sev": "info",
+   "title": "AP U6 Pro 剛重開機(2 分鐘前)",
+   "detail": "剛套用設定變更會重啟屬正常;若無人調整則是異常重啟。",
+   "fix": "若近期沒有改過設定,到 UniFi → 裝置 → AP U6 Pro → 洞察 查看重啟原因,並確認 PoE 供電是否穩定。",
+   "key": "AP U# Pro 剛重開機(# 分鐘前)"
   }
  ],
  "summary": {
-  "online": 0,
-  "offline": 2,
-  "spares": 3,
-  "switches": 0,
-  "switches_online": 0,
-  "clients": 0,
-  "crit": 3,
+  "online": 5,
+  "offline": 0,
+  "spares": 0,
+  "switches": 1,
+  "switches_online": 1,
+  "clients": 8,
+  "crit": 0,
   "warn": 1
  },
  "history": [
-  {
-   "ts": "11:13",
-   "clients": 169,
-   "ap": {
-    "4": {
-     "air": 22,
-     "retry": 7.7
-    },
-    "5": {
-     "air": 10,
-     "retry": 8.3
-    },
-    "U6 Pro": {
-     "air": 34,
-     "retry": 7.8
-    }
-   }
-  },
   {
    "ts": "11:16",
    "clients": 176,
@@ -2635,6 +2876,24 @@
    "ts": "18:36",
    "clients": 0,
    "ap": {}
+  },
+  {
+   "ts": "18:39",
+   "clients": 8,
+   "ap": {
+    "4": {
+     "air": 1,
+     "retry": 0.0
+    },
+    "5": {
+     "air": 4,
+     "retry": 0.0
+    },
+    "U6 Pro": {
+     "air": 9,
+     "retry": 0.0
+    }
+   }
   }
  ],
  "optimize": {
