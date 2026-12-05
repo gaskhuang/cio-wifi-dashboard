@@ -1,9 +1,7 @@
 {
- "ts": "2026-12-05 12:23:51",
+ "ts": "2026-12-05 12:27:06",
  "site": "全國資訊主管聯誼會",
- "ssids": [
-  "MoDA"
- ],
+ "ssids": [],
  "mikrotik": null,
  "crs": null,
  "mt_configured": true,
@@ -43,193 +41,8 @@
    "at_venue": true
   }
  ],
- "switches": [
-  {
-   "name": "全國資訊主管聯誼會",
-   "mac": "bcb92380507c",
-   "ip": "192.168.50.253",
-   "model": "Alta · 2/18 埠使用中",
-   "online": false,
-   "at_venue": true,
-   "poe_used": null,
-   "poe_budget": null,
-   "poe_budget_est": false,
-   "poe_pct": null,
-   "temp": null,
-   "ports": [
-    {
-     "idx": 1,
-     "ap": null,
-     "label": "",
-     "up": null,
-     "speed": null,
-     "poe": true,
-     "poe_w": null
-    },
-    {
-     "idx": 2,
-     "ap": "U6 Pro",
-     "label": "U6-Pro",
-     "up": null,
-     "speed": null,
-     "poe": true,
-     "poe_w": null
-    },
-    {
-     "idx": 3,
-     "ap": null,
-     "label": "",
-     "up": null,
-     "speed": null,
-     "poe": true,
-     "poe_w": null
-    },
-    {
-     "idx": 4,
-     "ap": "U6 Pro",
-     "label": "U6Pro",
-     "up": null,
-     "speed": null,
-     "poe": true,
-     "poe_w": null
-    },
-    {
-     "idx": 5,
-     "ap": "U6 Pro",
-     "label": "U6-Pro",
-     "up": null,
-     "speed": null,
-     "poe": true,
-     "poe_w": null
-    },
-    {
-     "idx": 6,
-     "ap": null,
-     "label": "",
-     "up": null,
-     "speed": null,
-     "poe": true,
-     "poe_w": null
-    },
-    {
-     "idx": 7,
-     "ap": null,
-     "label": "",
-     "up": null,
-     "speed": null,
-     "poe": true,
-     "poe_w": null
-    },
-    {
-     "idx": 8,
-     "ap": null,
-     "label": "",
-     "up": null,
-     "speed": null,
-     "poe": true,
-     "poe_w": null
-    },
-    {
-     "idx": 9,
-     "ap": null,
-     "label": "",
-     "up": null,
-     "speed": null,
-     "poe": false,
-     "poe_w": null
-    },
-    {
-     "idx": 10,
-     "ap": null,
-     "label": "",
-     "up": null,
-     "speed": null,
-     "poe": false,
-     "poe_w": null
-    },
-    {
-     "idx": 11,
-     "ap": null,
-     "label": "",
-     "up": null,
-     "speed": null,
-     "poe": false,
-     "poe_w": null
-    },
-    {
-     "idx": 12,
-     "ap": null,
-     "label": "",
-     "up": null,
-     "speed": null,
-     "poe": false,
-     "poe_w": null
-    },
-    {
-     "idx": 13,
-     "ap": null,
-     "label": "",
-     "up": null,
-     "speed": null,
-     "poe": false,
-     "poe_w": null
-    },
-    {
-     "idx": 14,
-     "ap": null,
-     "label": "",
-     "up": null,
-     "speed": null,
-     "poe": false,
-     "poe_w": null
-    },
-    {
-     "idx": 15,
-     "ap": null,
-     "label": "",
-     "up": null,
-     "speed": null,
-     "poe": false,
-     "poe_w": null
-    },
-    {
-     "idx": 16,
-     "ap": null,
-     "label": "全國總會IT(上行)",
-     "up": null,
-     "speed": null,
-     "poe": false,
-     "poe_w": null
-    },
-    {
-     "idx": 17,
-     "ap": null,
-     "label": "",
-     "up": null,
-     "speed": null,
-     "poe": false,
-     "poe_w": null
-    },
-    {
-     "idx": 18,
-     "ap": null,
-     "label": "",
-     "up": null,
-     "speed": null,
-     "poe": false,
-     "poe_w": null
-    }
-   ]
-  }
- ],
+ "switches": [],
  "issues": [
-  {
-   "sev": "crit",
-   "title": "交換器 全國資訊主管聯誼會 離線",
-   "detail": "最後位址 192.168.50.253。接在它下面的 AP U6 Pro、U6 Pro、U6 Pro 都會跟著斷線。",
-   "fix": "到現場確認交換器電源指示燈;檢查變壓器或 PoE 輸入,以及往 MikroTik 的上行網路線。",
-   "key": "sw_offline:全國資訊主管聯誼會"
-  },
   {
    "sev": "crit",
    "title": "AP 4 離線",
@@ -250,37 +63,26 @@
    "detail": "路由器 REST API 沒有回應,DHCP 與對外頻寬狀態無法取得。",
    "fix": "確認路由器是否斷電、對外線路是否中斷。若現場網路正常,多半是 DDNS 還沒更新到新位址:在 RB4011 上執行 /ip cloud force-update。",
    "key": "ccr_down"
+  },
+  {
+   "sev": "warn",
+   "title": "Alta 交換器資料讀不到",
+   "detail": "alta_watch.js 沒有在跑,或超過 3 分鐘沒更新;交換器與 PoE 狀態暫時無法顯示。",
+   "fix": "在 Mac mini 執行 screen -ls 確認 cio-alta 還在,並看 ~/cio-wifi-dashboard/alta.log。",
+   "key": "alta_stale"
   }
  ],
  "summary": {
   "online": 0,
   "offline": 2,
   "spares": 3,
-  "switches": 1,
+  "switches": 0,
   "switches_online": 0,
   "clients": 0,
-  "crit": 4,
-  "warn": 0
+  "crit": 3,
+  "warn": 1
  },
  "history": [
-  {
-   "ts": "05:02",
-   "clients": 0,
-   "ap": {
-    "4": {
-     "air": 1,
-     "retry": 0.0
-    },
-    "5": {
-     "air": 1,
-     "retry": 0.0
-    },
-    "U6 Pro": {
-     "air": 8,
-     "retry": 0.0
-    }
-   }
-  },
   {
    "ts": "05:05",
    "clients": 0,
@@ -2831,6 +2633,11 @@
   },
   {
    "ts": "12:23",
+   "clients": 0,
+   "ap": {}
+  },
+  {
+   "ts": "12:27",
    "clients": 0,
    "ap": {}
   }
