@@ -178,17 +178,17 @@ h2{font-size:12px;font-weight:600;letter-spacing:.1em;color:var(--ink3);
 </style>
 <div class="wrap">
   <div class="top">
-    <h1><span>網路戰情室</span><span class="site">全國資訊主管聯誼會 · SSID MoDA</span></h1>
-    <div class="stamp">資料時間 <b>2026-12-05 13:58:54</b> · 每 3 分鐘更新 · <span id="live">自動重新整理</span></div>
+    <h1><span>網路戰情室</span><span class="site">全國資訊主管聯誼會</span></h1>
+    <div class="stamp">資料時間 <b>2026-12-05 14:02:10</b> · 每 3 分鐘更新 · <span id="live">自動重新整理</span></div>
   </div>
 
   <div class="verdict crit">
     <span class="vtxt">2 項需要立即處理</span>
     <div class="kpis">
-      <div class="kpi"><b>1</b><span>線上 AP</span></div>
-      <div class="kpi"><b>1</b><span>連線用戶</span></div>
+      <div class="kpi"><b>0</b><span>線上 AP</span></div>
+      <div class="kpi"><b>0</b><span>連線用戶</span></div>
       <div class="kpi"><b class="crit" style="color:var(--crit)">2</b><span>嚴重</span></div>
-      <div class="kpi"><b style="color:var(--warn)">3</b><span>警告</span></div>
+      <div class="kpi"><b style="color:var(--warn)">1</b><span>警告</span></div>
       <div class="kpi"><b>0<i style="font-size:.6em;font-style:normal;opacity:.6">/0</i></b><span>交換器</span></div>
       <div class="kpi"><b>3</b><span>備用機</span></div>
     </div>
@@ -196,7 +196,7 @@ h2{font-size:12px;font-weight:600;letter-spacing:.1em;color:var(--ink3);
 
   <h2>封包流向（3D）</h2>
   <div id="flow3d-slot" class="flow3d-slot"></div>
-  <script type="application/json" id="flow-data">{"ts": "2026-12-05 13:58:54", "aps": [{"name": "4", "ip": "10.178.1.128", "clients": 1, "port": null}], "sw": {"name": null, "poe_used": null, "ports": [], "ports_up": 0, "ports_total": 18}, "mt": {"ok": false, "cpu": null, "down": null, "up": null, "leases": null, "pool": null, "active": "HiNet", "hinet_up": false, "g5_up": false}}</script>
+  <script type="application/json" id="flow-data">{"ts": "2026-12-05 14:02:10", "aps": [], "sw": {"name": null, "poe_used": null, "ports": [], "ports_up": 0, "ports_total": 18}, "mt": {"ok": false, "cpu": null, "down": null, "up": null, "leases": null, "pool": null, "active": "HiNet", "hinet_up": false, "g5_up": false}}</script>
 
   <h2>核心路由 MikroTik RB4011</h2>
   <div class="mtbad">RB4011 REST API 無回應,DHCP 與對外頻寬資料本輪無法取得</div>
@@ -205,44 +205,7 @@ h2{font-size:12px;font-weight:600;letter-spacing:.1em;color:var(--ink3);
   <p class="allclear">此站點沒有交換器資料。</p>
 
   <h2>各台 AP 即時指標</h2>
-  <div class="grid"><article class="ap ok">
-      <header class="ap-h">
-        <div class="ap-id">AP <b>4</b></div>
-        <div class="ap-tags">
-          <span class="tag dfs">ch 64 · 40MHz</span>
-          <span class="tag">1 人</span>
-        </div>
-      </header>
-      <div class="meters">
-        <div class="m">
-      <div class="m-top"><span class="m-lab">總空中時間</span>
-        <span class="m-val ok">1<span class="m-u">%</span></span></div>
-      <div class="track"><i class="fill ok" style="width:1%"></i>
-        <u class="tick" style="left:50%"></u><u class="tick" style="left:70%"></u></div>
-      <div class="m-note">自身 1% · 他源 0%</div>
-    </div>
-        <div class="m">
-      <div class="m-top"><span class="m-lab">他源干擾</span>
-        <span class="m-val ok">0<span class="m-u">%</span></span></div>
-      <div class="track"><i class="fill ok" style="width:0%"></i>
-        <u class="tick" style="left:25%"></u><u class="tick" style="left:40%"></u></div>
-      
-    </div>
-        <div class="m"><div class="m-top"><span class="m-lab">TX 重試</span><span class="m-val na">—</span></div><div class="m-note">計數器重置中,樣本不足</div></div>
-      </div>
-      <div class="sparkwrap"><span class="sp-lab">空中時間趨勢</span><svg class="spark" viewBox="0 0 132 30" preserveAspectRatio="none" aria-hidden="true">
-      <polygon points="0,30 0.0,29.2 1.1,29.2 2.3,29.2 3.4,29.2 4.6,29.2 5.7,29.2 6.8,29.2 8.0,29.2 9.1,29.2 10.2,29.2 11.4,29.2 12.5,29.2 13.7,29.2 14.8,29.2 15.9,29.2 17.1,29.2 18.2,29.2 19.3,29.2 20.5,29.2 21.6,29.2 22.8,29.2 23.9,29.2 25.0,29.2 26.2,29.2 27.3,29.2 28.4,29.2 29.6,29.2 30.7,29.2 31.9,29.2 33.0,29.2 34.1,29.2 35.3,29.2 36.4,29.2 37.6,29.2 38.7,29.2 39.8,29.2 41.0,29.2 42.1,24.5 43.2,24.5 44.4,29.2 45.5,29.2 46.7,29.2 47.8,29.2 48.9,29.2 50.1,29.2 51.2,29.2 52.3,26.1 53.5,27.6 54.6,29.2 55.8,28.4 56.9,22.1 58.0,28.4 59.2,28.4 60.3,28.4 61.4,29.2 62.6,29.2 63.7,24.5 64.9,20.5 66.0,28.4 67.1,0.0 68.3,23.7 69.4,27.6 70.6,24.5 71.7,6.3 72.8,26.1 74.0,27.6 75.1,22.9 76.2,24.5 77.4,19.7 78.5,16.6 79.7,7.9 80.8,9.5 81.9,25.3 83.1,23.7 84.2,10.3 85.3,12.6 86.5,23.7 87.6,26.8 88.8,11.1 89.9,27.6 91.0,27.6 92.2,15.8 93.3,26.8 94.4,23.7 95.6,27.6 96.7,28.4 97.9,28.4 99.0,23.7 100.1,1.6 101.3,18.2 102.4,27.6 103.6,26.8 104.7,11.8 105.8,28.4 107.0,26.1 108.1,26.8 109.2,23.7 110.4,18.2 111.5,27.6 112.7,28.4 113.8,27.6 114.9,28.4 116.1,27.6 117.2,24.5 118.3,22.9 119.5,27.6 120.6,29.2 121.8,17.4 122.9,29.2 124.0,29.2 125.2,29.2 126.3,29.2 127.4,29.2 128.6,29.2 129.7,29.2 130.9,29.2 132.0,29.2 132,30" class="sp-area"/>
-      <polyline points="0.0,29.2 1.1,29.2 2.3,29.2 3.4,29.2 4.6,29.2 5.7,29.2 6.8,29.2 8.0,29.2 9.1,29.2 10.2,29.2 11.4,29.2 12.5,29.2 13.7,29.2 14.8,29.2 15.9,29.2 17.1,29.2 18.2,29.2 19.3,29.2 20.5,29.2 21.6,29.2 22.8,29.2 23.9,29.2 25.0,29.2 26.2,29.2 27.3,29.2 28.4,29.2 29.6,29.2 30.7,29.2 31.9,29.2 33.0,29.2 34.1,29.2 35.3,29.2 36.4,29.2 37.6,29.2 38.7,29.2 39.8,29.2 41.0,29.2 42.1,24.5 43.2,24.5 44.4,29.2 45.5,29.2 46.7,29.2 47.8,29.2 48.9,29.2 50.1,29.2 51.2,29.2 52.3,26.1 53.5,27.6 54.6,29.2 55.8,28.4 56.9,22.1 58.0,28.4 59.2,28.4 60.3,28.4 61.4,29.2 62.6,29.2 63.7,24.5 64.9,20.5 66.0,28.4 67.1,0.0 68.3,23.7 69.4,27.6 70.6,24.5 71.7,6.3 72.8,26.1 74.0,27.6 75.1,22.9 76.2,24.5 77.4,19.7 78.5,16.6 79.7,7.9 80.8,9.5 81.9,25.3 83.1,23.7 84.2,10.3 85.3,12.6 86.5,23.7 87.6,26.8 88.8,11.1 89.9,27.6 91.0,27.6 92.2,15.8 93.3,26.8 94.4,23.7 95.6,27.6 96.7,28.4 97.9,28.4 99.0,23.7 100.1,1.6 101.3,18.2 102.4,27.6 103.6,26.8 104.7,11.8 105.8,28.4 107.0,26.1 108.1,26.8 109.2,23.7 110.4,18.2 111.5,27.6 112.7,28.4 113.8,27.6 114.9,28.4 116.1,27.6 117.2,24.5 118.3,22.9 119.5,27.6 120.6,29.2 121.8,17.4 122.9,29.2 124.0,29.2 125.2,29.2 126.3,29.2 127.4,29.2 128.6,29.2 129.7,29.2 130.9,29.2 132.0,29.2" class="sp-line"/>
-      <circle cx="132.0" cy="29.2" r="2.4" class="sp-dot"/></svg></div>
-      <dl class="facts">
-        <div><dt>發射功率</dt><dd>18 dBm <span class="sub">custom</span></dd></div>
-        <div><dt>CPU</dt><dd class="ok">1%</dd></div>
-        <div><dt>記憶體</dt><dd class="ok">38%</dd></div>
-        <div><dt>運作時間</dt><dd>11分</dd></div>
-        <div><dt>IP</dt><dd class="mono">10.178.1.128</dd></div>
-        <div><dt>Min RSSI</dt><dd>-75 dBm</dd></div>
-      </dl>
-    </article></div>
+  <div class="grid"></div>
 
   <h2>連線優化</h2>
   <div class="swpoe"><span>模式</span><b>觀察模式(只記錄,不踢)</b>
@@ -263,19 +226,7 @@ h2{font-size:12px;font-weight:600;letter-spacing:.1em;color:var(--ink3);
         <div class="iss-h"><span class="pill warn">警告</span>
           <h3>Alta 交換器資料讀不到</h3></div>
         <p class="iss-d">alta_watch.js 沒有在跑,或超過 3 分鐘沒更新;交換器與 PoE 狀態暫時無法顯示。</p>
-        <p class="iss-f"><span>建議</span>在 Mac mini 執行 screen -ls 確認 cio-alta 還在,並看 ~/cio-wifi-dashboard/alta.log。</p></li><li class="iss warn">
-        <div class="iss-h"><span class="pill warn">警告</span>
-          <h3>AP 4 上行只有 100 Mbps</h3></div>
-        <p class="iss-d">接在 上游交換器,應該要跑 1000 Mbps 以上。速率降到 100 Mbps 通常是網路線或水晶頭有一對線斷了,人多時這台會成為瓶頸。</p>
-        <p class="iss-f"><span>建議</span>更換 AP 4 的網路線,或重新壓水晶頭;換完到 UniFi 確認該埠回到 1 Gbps。</p></li><li class="iss warn">
-        <div class="iss-h"><span class="pill warn">警告</span>
-          <h3>AP 4 使用公司網段 10.178.1.128</h3></div>
-        <p class="iss-d">這台 AP 在線,但位址不在現場 192.168.88.x 網段。</p>
-        <p class="iss-f"><span>建議</span>確認 AP 4 接的是現場 switch,以及上游 VLAN／DHCP 設定是否正確。</p></li><li class="iss info">
-        <div class="iss-h"><span class="pill info">提示</span>
-          <h3>AP 4 剛重開機(11 分鐘前)</h3></div>
-        <p class="iss-d">剛套用設定變更會重啟屬正常;若無人調整則是異常重啟。</p>
-        <p class="iss-f"><span>建議</span>若近期沒有改過設定,到 UniFi → 裝置 → AP 4 → 洞察 查看重啟原因,並確認 PoE 供電是否穩定。</p></li></ol>
+        <p class="iss-f"><span>建議</span>在 Mac mini 執行 screen -ls 確認 cio-alta 還在,並看 ~/cio-wifi-dashboard/alta.log。</p></li></ol>
 
   <h2>判讀基準</h2>
   <div class="scroll"><table class="ref">
