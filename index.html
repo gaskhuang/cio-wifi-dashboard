@@ -179,156 +179,39 @@ h2{font-size:12px;font-weight:600;letter-spacing:.1em;color:var(--ink3);
 <div class="wrap">
   <div class="top">
     <h1><span>網路戰情室</span><span class="site">全國資訊主管聯誼會 · SSID MoDA</span></h1>
-    <div class="stamp">資料時間 <b>2026-12-05 12:20:46</b> · 每 3 分鐘更新 · <span id="live">自動重新整理</span></div>
+    <div class="stamp">資料時間 <b>2026-12-05 12:23:51</b> · 每 3 分鐘更新 · <span id="live">自動重新整理</span></div>
   </div>
 
   <div class="verdict crit">
-    <span class="vtxt">3 項需要立即處理</span>
+    <span class="vtxt">4 項需要立即處理</span>
     <div class="kpis">
-      <div class="kpi"><b>3</b><span>線上 AP</span></div>
-      <div class="kpi"><b>24</b><span>連線用戶</span></div>
-      <div class="kpi"><b class="crit" style="color:var(--crit)">3</b><span>嚴重</span></div>
+      <div class="kpi"><b>0</b><span>線上 AP</span></div>
+      <div class="kpi"><b>0</b><span>連線用戶</span></div>
+      <div class="kpi"><b class="crit" style="color:var(--crit)">4</b><span>嚴重</span></div>
       <div class="kpi"><b style="color:inherit">0</b><span>警告</span></div>
-      <div class="kpi"><b>1<i style="font-size:.6em;font-style:normal;opacity:.6">/1</i></b><span>交換器</span></div>
-      <div class="kpi"><b>0</b><span>備用機</span></div>
+      <div class="kpi"><b>0<i style="font-size:.6em;font-style:normal;opacity:.6">/1</i></b><span>交換器</span></div>
+      <div class="kpi"><b>3</b><span>備用機</span></div>
     </div>
   </div>
 
   <h2>封包流向（3D）</h2>
   <div id="flow3d-slot" class="flow3d-slot"></div>
-  <script type="application/json" id="flow-data">{"ts": "2026-12-05 12:20:46", "aps": [{"name": "U6 Pro .252", "ip": "192.168.50.252", "clients": 10, "port": 2}, {"name": "U6 Pro .245", "ip": "192.168.50.245", "clients": 4, "port": 4}, {"name": "U6 Pro .250", "ip": "192.168.50.250", "clients": 10, "port": 5}], "sw": {"name": "Alta 交換器", "poe_used": 6.7, "ports": [{"idx": 5, "up": true}, {"idx": 16, "up": true}], "ports_up": 2, "ports_total": 18}, "mt": {"ok": false, "cpu": null, "down": null, "up": null, "leases": null, "pool": null, "active": "HiNet", "hinet_up": false, "g5_up": false}}</script>
+  <script type="application/json" id="flow-data">{"ts": "2026-12-05 12:23:51", "aps": [], "sw": {"name": "Alta 交換器", "poe_used": null, "ports": [{"idx": 1, "up": null}, {"idx": 2, "up": null}, {"idx": 3, "up": null}, {"idx": 4, "up": null}, {"idx": 5, "up": null}, {"idx": 6, "up": null}, {"idx": 7, "up": null}, {"idx": 8, "up": null}, {"idx": 9, "up": null}, {"idx": 10, "up": null}, {"idx": 11, "up": null}, {"idx": 12, "up": null}, {"idx": 13, "up": null}, {"idx": 14, "up": null}, {"idx": 15, "up": null}, {"idx": 16, "up": null}, {"idx": 17, "up": null}, {"idx": 18, "up": null}], "ports_up": 0, "ports_total": 18}, "mt": {"ok": false, "cpu": null, "down": null, "up": null, "leases": null, "pool": null, "active": "HiNet", "hinet_up": false, "g5_up": false}}</script>
 
   <h2>核心路由 MikroTik RB4011</h2>
   <div class="mtbad">RB4011 REST API 無回應,DHCP 與對外頻寬資料本輪無法取得</div>
 
   <h2>交換器／PoE 供電</h2>
   <div class="swgrid"><div class="swcard">
-      <div class="swhead"><b>全國資訊主管聯誼會</b><span class="swst ok">線上</span></div>
+      <div class="swhead"><b>全國資訊主管聯誼會</b><span class="swst crit">離線・最後在現場</span></div>
       <div class="swmeta mono">Alta · 2/18 埠使用中 · 192.168.50.253</div>
-      <div class="swpoe"><span>PoE 用量</span><b class="ok">6.7 W</b><span>0%</span></div>
+      <div class="swpoe"><span>PoE 用量</span><b>—</b><span>離線時無資料</span></div>
       <table class="ref swtbl"><thead><tr><th>埠</th><th>接的設備</th><th>連線</th><th>PoE</th></tr></thead>
-      <tbody><tr><td class="n">5</td><td>AP U6 Pro</td><td class="n g">1000 Mbps</td><td class="n">6.7 W</td></tr><tr><td class="n">16</td><td>全國總會IT(上行)</td><td class="n g">1000 Mbps</td><td class="n">—</td></tr></tbody></table>
+      <tbody><tr><td class="n">1</td><td></td><td class="n">—</td><td class="n">—</td></tr><tr><td class="n">2</td><td>AP U6 Pro</td><td class="n">—</td><td class="n">—</td></tr><tr><td class="n">3</td><td></td><td class="n">—</td><td class="n">—</td></tr><tr><td class="n">4</td><td>AP U6 Pro</td><td class="n">—</td><td class="n">—</td></tr><tr><td class="n">5</td><td>AP U6 Pro</td><td class="n">—</td><td class="n">—</td></tr><tr><td class="n">6</td><td></td><td class="n">—</td><td class="n">—</td></tr><tr><td class="n">7</td><td></td><td class="n">—</td><td class="n">—</td></tr><tr><td class="n">8</td><td></td><td class="n">—</td><td class="n">—</td></tr><tr><td class="n">9</td><td>上行／供電輸入</td><td class="n">—</td><td class="n">—</td></tr><tr><td class="n">10</td><td>上行／供電輸入</td><td class="n">—</td><td class="n">—</td></tr><tr><td class="n">11</td><td>上行／供電輸入</td><td class="n">—</td><td class="n">—</td></tr><tr><td class="n">12</td><td>上行／供電輸入</td><td class="n">—</td><td class="n">—</td></tr><tr><td class="n">13</td><td>上行／供電輸入</td><td class="n">—</td><td class="n">—</td></tr><tr><td class="n">14</td><td>上行／供電輸入</td><td class="n">—</td><td class="n">—</td></tr><tr><td class="n">15</td><td>上行／供電輸入</td><td class="n">—</td><td class="n">—</td></tr><tr><td class="n">16</td><td>全國總會IT(上行)</td><td class="n">—</td><td class="n">—</td></tr><tr><td class="n">17</td><td>上行／供電輸入</td><td class="n">—</td><td class="n">—</td></tr><tr><td class="n">18</td><td>上行／供電輸入</td><td class="n">—</td><td class="n">—</td></tr></tbody></table>
     </div></div>
 
   <h2>各台 AP 即時指標</h2>
-  <div class="grid"><article class="ap ok">
-      <header class="ap-h">
-        <div class="ap-id">AP <b>U6 Pro</b></div>
-        <div class="ap-tags">
-          <span class="tag">ch 36 · 40MHz</span>
-          <span class="tag">4 人</span>
-        </div>
-      </header>
-      <div class="meters">
-        <div class="m">
-      <div class="m-top"><span class="m-lab">總空中時間</span>
-        <span class="m-val ok">7<span class="m-u">%</span></span></div>
-      <div class="track"><i class="fill ok" style="width:7%"></i>
-        <u class="tick" style="left:50%"></u><u class="tick" style="left:70%"></u></div>
-      <div class="m-note">自身 1% · 他源 6%</div>
-    </div>
-        <div class="m">
-      <div class="m-top"><span class="m-lab">他源干擾</span>
-        <span class="m-val ok">6<span class="m-u">%</span></span></div>
-      <div class="track"><i class="fill ok" style="width:6%"></i>
-        <u class="tick" style="left:25%"></u><u class="tick" style="left:40%"></u></div>
-      
-    </div>
-        <div class="m"><div class="m-top"><span class="m-lab">TX 重試</span><span class="m-val na">—</span></div><div class="m-note">計數器重置中,樣本不足</div></div>
-      </div>
-      <div class="sparkwrap"><span class="sp-lab">空中時間趨勢</span><svg class="spark" viewBox="0 0 132 30" preserveAspectRatio="none" aria-hidden="true">
-      <polygon points="0,30 0.0,25.0 0.9,25.6 1.8,25.0 2.8,25.6 3.7,25.0 4.6,25.6 5.5,25.0 6.5,25.6 7.4,25.0 8.3,25.6 9.2,25.6 10.2,25.0 11.1,25.6 12.0,24.4 12.9,24.4 13.8,25.0 14.8,25.0 15.7,25.0 16.6,25.6 17.5,24.4 18.5,25.6 19.4,25.6 20.3,25.0 21.2,25.6 22.2,25.0 23.1,25.0 24.0,25.0 24.9,25.0 25.8,25.0 26.8,25.0 27.7,25.0 28.6,25.0 29.5,25.0 30.5,25.0 31.4,25.0 32.3,25.0 33.2,25.0 34.2,24.4 35.1,25.0 36.0,25.6 36.9,25.6 37.8,25.6 38.8,25.6 39.7,25.0 40.6,26.1 41.5,25.6 42.5,25.6 43.4,25.0 44.3,25.0 45.2,25.0 46.2,24.4 47.1,25.0 48.0,25.0 48.9,23.9 49.8,25.0 50.8,25.0 51.7,25.6 52.6,25.6 53.5,25.6 54.5,26.1 55.4,23.9 56.3,25.0 57.2,25.6 58.2,24.4 59.1,24.4 60.0,23.9 60.9,23.9 61.8,24.4 62.8,24.4 63.7,24.4 64.6,17.8 65.5,16.7 66.5,21.7 67.4,25.6 68.3,24.4 69.2,24.4 70.2,23.9 71.1,24.4 72.0,23.9 72.9,23.9 73.8,23.9 74.8,15.6 75.7,20.6 76.6,18.9 77.5,22.8 78.5,25.0 79.4,23.3 80.3,17.2 81.2,11.7 82.2,17.2 83.1,11.7 84.0,15.6 84.9,11.1 85.8,22.8 86.8,21.1 87.7,12.8 88.6,22.2 89.5,21.1 90.5,18.9 91.4,10.0 92.3,23.3 93.2,22.8 94.2,22.2 95.1,24.4 96.0,0.0 96.9,10.0 97.8,13.3 98.8,15.0 99.7,12.8 100.6,21.7 101.5,7.8 102.5,21.7 103.4,21.7 104.3,19.4 105.2,20.6 106.2,22.2 107.1,13.9 108.0,12.8 108.9,17.8 109.8,22.8 110.8,13.3 111.7,8.3 112.6,8.9 113.5,8.9 114.5,13.9 115.4,21.1 116.3,14.4 117.2,15.0 118.2,20.0 119.1,21.7 120.0,17.2 120.9,11.7 121.8,14.4 122.8,20.6 123.7,22.2 124.6,19.4 125.5,23.3 126.5,22.8 127.4,22.2 128.3,20.6 129.2,22.8 130.2,21.7 131.1,18.9 132.0,22.2 132,30" class="sp-area"/>
-      <polyline points="0.0,25.0 0.9,25.6 1.8,25.0 2.8,25.6 3.7,25.0 4.6,25.6 5.5,25.0 6.5,25.6 7.4,25.0 8.3,25.6 9.2,25.6 10.2,25.0 11.1,25.6 12.0,24.4 12.9,24.4 13.8,25.0 14.8,25.0 15.7,25.0 16.6,25.6 17.5,24.4 18.5,25.6 19.4,25.6 20.3,25.0 21.2,25.6 22.2,25.0 23.1,25.0 24.0,25.0 24.9,25.0 25.8,25.0 26.8,25.0 27.7,25.0 28.6,25.0 29.5,25.0 30.5,25.0 31.4,25.0 32.3,25.0 33.2,25.0 34.2,24.4 35.1,25.0 36.0,25.6 36.9,25.6 37.8,25.6 38.8,25.6 39.7,25.0 40.6,26.1 41.5,25.6 42.5,25.6 43.4,25.0 44.3,25.0 45.2,25.0 46.2,24.4 47.1,25.0 48.0,25.0 48.9,23.9 49.8,25.0 50.8,25.0 51.7,25.6 52.6,25.6 53.5,25.6 54.5,26.1 55.4,23.9 56.3,25.0 57.2,25.6 58.2,24.4 59.1,24.4 60.0,23.9 60.9,23.9 61.8,24.4 62.8,24.4 63.7,24.4 64.6,17.8 65.5,16.7 66.5,21.7 67.4,25.6 68.3,24.4 69.2,24.4 70.2,23.9 71.1,24.4 72.0,23.9 72.9,23.9 73.8,23.9 74.8,15.6 75.7,20.6 76.6,18.9 77.5,22.8 78.5,25.0 79.4,23.3 80.3,17.2 81.2,11.7 82.2,17.2 83.1,11.7 84.0,15.6 84.9,11.1 85.8,22.8 86.8,21.1 87.7,12.8 88.6,22.2 89.5,21.1 90.5,18.9 91.4,10.0 92.3,23.3 93.2,22.8 94.2,22.2 95.1,24.4 96.0,0.0 96.9,10.0 97.8,13.3 98.8,15.0 99.7,12.8 100.6,21.7 101.5,7.8 102.5,21.7 103.4,21.7 104.3,19.4 105.2,20.6 106.2,22.2 107.1,13.9 108.0,12.8 108.9,17.8 109.8,22.8 110.8,13.3 111.7,8.3 112.6,8.9 113.5,8.9 114.5,13.9 115.4,21.1 116.3,14.4 117.2,15.0 118.2,20.0 119.1,21.7 120.0,17.2 120.9,11.7 121.8,14.4 122.8,20.6 123.7,22.2 124.6,19.4 125.5,23.3 126.5,22.8 127.4,22.2 128.3,20.6 129.2,22.8 130.2,21.7 131.1,18.9 132.0,22.2" class="sp-line"/>
-      <circle cx="132.0" cy="22.2" r="2.4" class="sp-dot"/></svg></div>
-      <dl class="facts">
-        <div><dt>發射功率</dt><dd>26 dBm <span class="sub">high</span></dd></div>
-        <div><dt>CPU</dt><dd class="ok">16%</dd></div>
-        <div><dt>記憶體</dt><dd class="ok">59%</dd></div>
-        <div><dt>運作時間</dt><dd>1時25分</dd></div>
-        <div><dt>IP</dt><dd class="mono">192.168.50.245</dd></div>
-        <div><dt>Min RSSI</dt><dd>-75 dBm</dd></div>
-      </dl>
-    </article><article class="ap ok">
-      <header class="ap-h">
-        <div class="ap-id">AP <b>U6 Pro</b></div>
-        <div class="ap-tags">
-          <span class="tag dfs">ch 140 · 40MHz</span>
-          <span class="tag">10 人</span>
-        </div>
-      </header>
-      <div class="meters">
-        <div class="m">
-      <div class="m-top"><span class="m-lab">總空中時間</span>
-        <span class="m-val ok">4<span class="m-u">%</span></span></div>
-      <div class="track"><i class="fill ok" style="width:4%"></i>
-        <u class="tick" style="left:50%"></u><u class="tick" style="left:70%"></u></div>
-      <div class="m-note">自身 3% · 他源 1%</div>
-    </div>
-        <div class="m">
-      <div class="m-top"><span class="m-lab">他源干擾</span>
-        <span class="m-val ok">1<span class="m-u">%</span></span></div>
-      <div class="track"><i class="fill ok" style="width:1%"></i>
-        <u class="tick" style="left:25%"></u><u class="tick" style="left:40%"></u></div>
-      
-    </div>
-        <div class="m">
-      <div class="m-top"><span class="m-lab">TX 重試</span>
-        <span class="m-val ok">9.1<span class="m-u">%</span></span></div>
-      <div class="track"><i class="fill ok" style="width:9.1%"></i>
-        <u class="tick" style="left:20%"></u><u class="tick" style="left:30%"></u></div>
-      
-    </div>
-      </div>
-      <div class="sparkwrap"><span class="sp-lab">空中時間趨勢</span><svg class="spark" viewBox="0 0 132 30" preserveAspectRatio="none" aria-hidden="true">
-      <polygon points="0,30 0.0,25.0 0.9,25.6 1.8,25.0 2.8,25.6 3.7,25.0 4.6,25.6 5.5,25.0 6.5,25.6 7.4,25.0 8.3,25.6 9.2,25.6 10.2,25.0 11.1,25.6 12.0,24.4 12.9,24.4 13.8,25.0 14.8,25.0 15.7,25.0 16.6,25.6 17.5,24.4 18.5,25.6 19.4,25.6 20.3,25.0 21.2,25.6 22.2,25.0 23.1,25.0 24.0,25.0 24.9,25.0 25.8,25.0 26.8,25.0 27.7,25.0 28.6,25.0 29.5,25.0 30.5,25.0 31.4,25.0 32.3,25.0 33.2,25.0 34.2,24.4 35.1,25.0 36.0,25.6 36.9,25.6 37.8,25.6 38.8,25.6 39.7,25.0 40.6,26.1 41.5,25.6 42.5,25.6 43.4,25.0 44.3,25.0 45.2,25.0 46.2,24.4 47.1,25.0 48.0,25.0 48.9,23.9 49.8,25.0 50.8,25.0 51.7,25.6 52.6,25.6 53.5,25.6 54.5,26.1 55.4,23.9 56.3,25.0 57.2,25.6 58.2,24.4 59.1,24.4 60.0,23.9 60.9,23.9 61.8,24.4 62.8,24.4 63.7,24.4 64.6,17.8 65.5,16.7 66.5,21.7 67.4,25.6 68.3,24.4 69.2,24.4 70.2,23.9 71.1,24.4 72.0,23.9 72.9,23.9 73.8,23.9 74.8,15.6 75.7,20.6 76.6,18.9 77.5,22.8 78.5,25.0 79.4,23.3 80.3,17.2 81.2,11.7 82.2,17.2 83.1,11.7 84.0,15.6 84.9,11.1 85.8,22.8 86.8,21.1 87.7,12.8 88.6,22.2 89.5,21.1 90.5,18.9 91.4,10.0 92.3,23.3 93.2,22.8 94.2,22.2 95.1,24.4 96.0,0.0 96.9,10.0 97.8,13.3 98.8,15.0 99.7,12.8 100.6,21.7 101.5,7.8 102.5,21.7 103.4,21.7 104.3,19.4 105.2,20.6 106.2,22.2 107.1,13.9 108.0,12.8 108.9,17.8 109.8,22.8 110.8,13.3 111.7,8.3 112.6,8.9 113.5,8.9 114.5,13.9 115.4,21.1 116.3,14.4 117.2,15.0 118.2,20.0 119.1,21.7 120.0,17.2 120.9,11.7 121.8,14.4 122.8,20.6 123.7,22.2 124.6,19.4 125.5,23.3 126.5,22.8 127.4,22.2 128.3,20.6 129.2,22.8 130.2,21.7 131.1,18.9 132.0,22.2 132,30" class="sp-area"/>
-      <polyline points="0.0,25.0 0.9,25.6 1.8,25.0 2.8,25.6 3.7,25.0 4.6,25.6 5.5,25.0 6.5,25.6 7.4,25.0 8.3,25.6 9.2,25.6 10.2,25.0 11.1,25.6 12.0,24.4 12.9,24.4 13.8,25.0 14.8,25.0 15.7,25.0 16.6,25.6 17.5,24.4 18.5,25.6 19.4,25.6 20.3,25.0 21.2,25.6 22.2,25.0 23.1,25.0 24.0,25.0 24.9,25.0 25.8,25.0 26.8,25.0 27.7,25.0 28.6,25.0 29.5,25.0 30.5,25.0 31.4,25.0 32.3,25.0 33.2,25.0 34.2,24.4 35.1,25.0 36.0,25.6 36.9,25.6 37.8,25.6 38.8,25.6 39.7,25.0 40.6,26.1 41.5,25.6 42.5,25.6 43.4,25.0 44.3,25.0 45.2,25.0 46.2,24.4 47.1,25.0 48.0,25.0 48.9,23.9 49.8,25.0 50.8,25.0 51.7,25.6 52.6,25.6 53.5,25.6 54.5,26.1 55.4,23.9 56.3,25.0 57.2,25.6 58.2,24.4 59.1,24.4 60.0,23.9 60.9,23.9 61.8,24.4 62.8,24.4 63.7,24.4 64.6,17.8 65.5,16.7 66.5,21.7 67.4,25.6 68.3,24.4 69.2,24.4 70.2,23.9 71.1,24.4 72.0,23.9 72.9,23.9 73.8,23.9 74.8,15.6 75.7,20.6 76.6,18.9 77.5,22.8 78.5,25.0 79.4,23.3 80.3,17.2 81.2,11.7 82.2,17.2 83.1,11.7 84.0,15.6 84.9,11.1 85.8,22.8 86.8,21.1 87.7,12.8 88.6,22.2 89.5,21.1 90.5,18.9 91.4,10.0 92.3,23.3 93.2,22.8 94.2,22.2 95.1,24.4 96.0,0.0 96.9,10.0 97.8,13.3 98.8,15.0 99.7,12.8 100.6,21.7 101.5,7.8 102.5,21.7 103.4,21.7 104.3,19.4 105.2,20.6 106.2,22.2 107.1,13.9 108.0,12.8 108.9,17.8 109.8,22.8 110.8,13.3 111.7,8.3 112.6,8.9 113.5,8.9 114.5,13.9 115.4,21.1 116.3,14.4 117.2,15.0 118.2,20.0 119.1,21.7 120.0,17.2 120.9,11.7 121.8,14.4 122.8,20.6 123.7,22.2 124.6,19.4 125.5,23.3 126.5,22.8 127.4,22.2 128.3,20.6 129.2,22.8 130.2,21.7 131.1,18.9 132.0,22.2" class="sp-line"/>
-      <circle cx="132.0" cy="22.2" r="2.4" class="sp-dot"/></svg></div>
-      <dl class="facts">
-        <div><dt>發射功率</dt><dd>24 dBm <span class="sub">high</span></dd></div>
-        <div><dt>CPU</dt><dd class="ok">11%</dd></div>
-        <div><dt>記憶體</dt><dd class="ok">61%</dd></div>
-        <div><dt>運作時間</dt><dd>17時42分</dd></div>
-        <div><dt>IP</dt><dd class="mono">192.168.50.252</dd></div>
-        <div><dt>Min RSSI</dt><dd>-75 dBm</dd></div>
-      </dl>
-    </article><article class="ap ok">
-      <header class="ap-h">
-        <div class="ap-id">AP <b>U6 Pro</b></div>
-        <div class="ap-tags">
-          <span class="tag">ch 161 · 40MHz</span>
-          <span class="tag">10 人</span>
-        </div>
-      </header>
-      <div class="meters">
-        <div class="m">
-      <div class="m-top"><span class="m-lab">總空中時間</span>
-        <span class="m-val ok">14<span class="m-u">%</span></span></div>
-      <div class="track"><i class="fill ok" style="width:14%"></i>
-        <u class="tick" style="left:50%"></u><u class="tick" style="left:70%"></u></div>
-      <div class="m-note">自身 1% · 他源 13%</div>
-    </div>
-        <div class="m">
-      <div class="m-top"><span class="m-lab">他源干擾</span>
-        <span class="m-val ok">13<span class="m-u">%</span></span></div>
-      <div class="track"><i class="fill ok" style="width:13%"></i>
-        <u class="tick" style="left:25%"></u><u class="tick" style="left:40%"></u></div>
-      
-    </div>
-        <div class="m"><div class="m-top"><span class="m-lab">TX 重試</span><span class="m-val na">—</span></div><div class="m-note">計數器重置中,樣本不足</div></div>
-      </div>
-      <div class="sparkwrap"><span class="sp-lab">空中時間趨勢</span><svg class="spark" viewBox="0 0 132 30" preserveAspectRatio="none" aria-hidden="true">
-      <polygon points="0,30 0.0,25.0 0.9,25.6 1.8,25.0 2.8,25.6 3.7,25.0 4.6,25.6 5.5,25.0 6.5,25.6 7.4,25.0 8.3,25.6 9.2,25.6 10.2,25.0 11.1,25.6 12.0,24.4 12.9,24.4 13.8,25.0 14.8,25.0 15.7,25.0 16.6,25.6 17.5,24.4 18.5,25.6 19.4,25.6 20.3,25.0 21.2,25.6 22.2,25.0 23.1,25.0 24.0,25.0 24.9,25.0 25.8,25.0 26.8,25.0 27.7,25.0 28.6,25.0 29.5,25.0 30.5,25.0 31.4,25.0 32.3,25.0 33.2,25.0 34.2,24.4 35.1,25.0 36.0,25.6 36.9,25.6 37.8,25.6 38.8,25.6 39.7,25.0 40.6,26.1 41.5,25.6 42.5,25.6 43.4,25.0 44.3,25.0 45.2,25.0 46.2,24.4 47.1,25.0 48.0,25.0 48.9,23.9 49.8,25.0 50.8,25.0 51.7,25.6 52.6,25.6 53.5,25.6 54.5,26.1 55.4,23.9 56.3,25.0 57.2,25.6 58.2,24.4 59.1,24.4 60.0,23.9 60.9,23.9 61.8,24.4 62.8,24.4 63.7,24.4 64.6,17.8 65.5,16.7 66.5,21.7 67.4,25.6 68.3,24.4 69.2,24.4 70.2,23.9 71.1,24.4 72.0,23.9 72.9,23.9 73.8,23.9 74.8,15.6 75.7,20.6 76.6,18.9 77.5,22.8 78.5,25.0 79.4,23.3 80.3,17.2 81.2,11.7 82.2,17.2 83.1,11.7 84.0,15.6 84.9,11.1 85.8,22.8 86.8,21.1 87.7,12.8 88.6,22.2 89.5,21.1 90.5,18.9 91.4,10.0 92.3,23.3 93.2,22.8 94.2,22.2 95.1,24.4 96.0,0.0 96.9,10.0 97.8,13.3 98.8,15.0 99.7,12.8 100.6,21.7 101.5,7.8 102.5,21.7 103.4,21.7 104.3,19.4 105.2,20.6 106.2,22.2 107.1,13.9 108.0,12.8 108.9,17.8 109.8,22.8 110.8,13.3 111.7,8.3 112.6,8.9 113.5,8.9 114.5,13.9 115.4,21.1 116.3,14.4 117.2,15.0 118.2,20.0 119.1,21.7 120.0,17.2 120.9,11.7 121.8,14.4 122.8,20.6 123.7,22.2 124.6,19.4 125.5,23.3 126.5,22.8 127.4,22.2 128.3,20.6 129.2,22.8 130.2,21.7 131.1,18.9 132.0,22.2 132,30" class="sp-area"/>
-      <polyline points="0.0,25.0 0.9,25.6 1.8,25.0 2.8,25.6 3.7,25.0 4.6,25.6 5.5,25.0 6.5,25.6 7.4,25.0 8.3,25.6 9.2,25.6 10.2,25.0 11.1,25.6 12.0,24.4 12.9,24.4 13.8,25.0 14.8,25.0 15.7,25.0 16.6,25.6 17.5,24.4 18.5,25.6 19.4,25.6 20.3,25.0 21.2,25.6 22.2,25.0 23.1,25.0 24.0,25.0 24.9,25.0 25.8,25.0 26.8,25.0 27.7,25.0 28.6,25.0 29.5,25.0 30.5,25.0 31.4,25.0 32.3,25.0 33.2,25.0 34.2,24.4 35.1,25.0 36.0,25.6 36.9,25.6 37.8,25.6 38.8,25.6 39.7,25.0 40.6,26.1 41.5,25.6 42.5,25.6 43.4,25.0 44.3,25.0 45.2,25.0 46.2,24.4 47.1,25.0 48.0,25.0 48.9,23.9 49.8,25.0 50.8,25.0 51.7,25.6 52.6,25.6 53.5,25.6 54.5,26.1 55.4,23.9 56.3,25.0 57.2,25.6 58.2,24.4 59.1,24.4 60.0,23.9 60.9,23.9 61.8,24.4 62.8,24.4 63.7,24.4 64.6,17.8 65.5,16.7 66.5,21.7 67.4,25.6 68.3,24.4 69.2,24.4 70.2,23.9 71.1,24.4 72.0,23.9 72.9,23.9 73.8,23.9 74.8,15.6 75.7,20.6 76.6,18.9 77.5,22.8 78.5,25.0 79.4,23.3 80.3,17.2 81.2,11.7 82.2,17.2 83.1,11.7 84.0,15.6 84.9,11.1 85.8,22.8 86.8,21.1 87.7,12.8 88.6,22.2 89.5,21.1 90.5,18.9 91.4,10.0 92.3,23.3 93.2,22.8 94.2,22.2 95.1,24.4 96.0,0.0 96.9,10.0 97.8,13.3 98.8,15.0 99.7,12.8 100.6,21.7 101.5,7.8 102.5,21.7 103.4,21.7 104.3,19.4 105.2,20.6 106.2,22.2 107.1,13.9 108.0,12.8 108.9,17.8 109.8,22.8 110.8,13.3 111.7,8.3 112.6,8.9 113.5,8.9 114.5,13.9 115.4,21.1 116.3,14.4 117.2,15.0 118.2,20.0 119.1,21.7 120.0,17.2 120.9,11.7 121.8,14.4 122.8,20.6 123.7,22.2 124.6,19.4 125.5,23.3 126.5,22.8 127.4,22.2 128.3,20.6 129.2,22.8 130.2,21.7 131.1,18.9 132.0,22.2" class="sp-line"/>
-      <circle cx="132.0" cy="22.2" r="2.4" class="sp-dot"/></svg></div>
-      <dl class="facts">
-        <div><dt>發射功率</dt><dd>26 dBm <span class="sub">?</span></dd></div>
-        <div><dt>CPU</dt><dd class="ok">11%</dd></div>
-        <div><dt>記憶體</dt><dd class="ok">60%</dd></div>
-        <div><dt>運作時間</dt><dd>17時42分</dd></div>
-        <div><dt>IP</dt><dd class="mono">192.168.50.250</dd></div>
-        <div><dt>Min RSSI</dt><dd>-75 dBm</dd></div>
-      </dl>
-    </article></div>
+  <div class="grid"></div>
 
   <h2>連線優化</h2>
   <div class="swpoe"><span>模式</span><b>觀察模式(只記錄,不踢)</b>
@@ -338,6 +221,10 @@ h2{font-size:12px;font-weight:600;letter-spacing:.1em;color:var(--ink3);
 
   <h2>需要調整的項目</h2>
   <ol class="isslist"><li class="iss crit">
+        <div class="iss-h"><span class="pill crit">嚴重</span>
+          <h3>交換器 全國資訊主管聯誼會 離線</h3></div>
+        <p class="iss-d">最後位址 192.168.50.253。接在它下面的 AP U6 Pro、U6 Pro、U6 Pro 都會跟著斷線。</p>
+        <p class="iss-f"><span>建議</span>到現場確認交換器電源指示燈;檢查變壓器或 PoE 輸入,以及往 MikroTik 的上行網路線。</p></li><li class="iss crit">
         <div class="iss-h"><span class="pill crit">嚴重</span>
           <h3>AP 4 離線</h3></div>
         <p class="iss-d">現役機 192.168.50.246 失聯,該區域目前沒有訊號涵蓋。</p>
@@ -370,7 +257,7 @@ h2{font-size:12px;font-weight:600;letter-spacing:.1em;color:var(--ink3);
 
   <div class="foot">
     <div><b>資料來源</b> UniFi OS API(m09829.hostifi.com · site 全國資訊主管聯誼會)每 3 分鐘擷取一次</div>
-    <div><b>備用機</b> 0 台尚未佈署(未用數字編號命名),不列入告警</div>
+    <div><b>備用機</b> 3 台尚未佈署(未用數字編號命名),不列入告警</div>
     <div><b>DFS 說明</b> 頻道 52–144 屬 DFS,偵測到雷達訊號會被迫跳頻造成瞬斷,現場活動建議避開</div>
   </div>
 </div>

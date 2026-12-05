@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-05 12:20:46",
+ "ts": "2026-12-05 12:23:51",
  "site": "全國資訊主管聯誼會",
  "ssids": [
   "MoDA"
@@ -8,110 +8,7 @@
  "crs": null,
  "mt_configured": true,
  "crs_configured": false,
- "aps": [
-  {
-   "name": "U6 Pro",
-   "device": "U6 Pro",
-   "virtual": false,
-   "radio": "wifi1",
-   "ip": "192.168.50.245",
-   "weak": 2,
-   "slow": 1,
-   "weakest": -87,
-   "uptime": 5135,
-   "clients": 4,
-   "dev_clients": 4,
-   "clients_6g": 0,
-   "channel": 36,
-   "bw": 40,
-   "dfs": false,
-   "cfg_channel": 36,
-   "radio_state": "RUN",
-   "tx_power": 26,
-   "tx_power_mode": "high",
-   "max_txpower": 26,
-   "min_rssi_on": true,
-   "min_rssi": -75,
-   "cpu": 16.1,
-   "mem": 59.4,
-   "airtime": 7,
-   "self_use": 1,
-   "interference": 6,
-   "tx_retry": 17.2,
-   "retry_ok": false,
-   "up_sw": "全國資訊主管聯誼會",
-   "up_port": 4,
-   "up_speed": 1000
-  },
-  {
-   "name": "U6 Pro",
-   "device": "U6 Pro",
-   "virtual": false,
-   "radio": "wifi1",
-   "ip": "192.168.50.252",
-   "weak": 1,
-   "slow": 1,
-   "weakest": -86,
-   "uptime": 63764,
-   "clients": 10,
-   "dev_clients": 10,
-   "clients_6g": 0,
-   "channel": 140,
-   "bw": 40,
-   "dfs": true,
-   "cfg_channel": 140,
-   "radio_state": "RUN",
-   "tx_power": 24,
-   "tx_power_mode": "high",
-   "max_txpower": 26,
-   "min_rssi_on": true,
-   "min_rssi": -75,
-   "cpu": 11.2,
-   "mem": 61.3,
-   "airtime": 4,
-   "self_use": 3,
-   "interference": 1,
-   "tx_retry": 9.1,
-   "retry_ok": true,
-   "up_sw": "全國資訊主管聯誼會",
-   "up_port": 2,
-   "up_speed": 1000
-  },
-  {
-   "name": "U6 Pro",
-   "device": "U6 Pro",
-   "virtual": false,
-   "radio": "wifi1",
-   "ip": "192.168.50.250",
-   "weak": 1,
-   "slow": 1,
-   "weakest": -81,
-   "uptime": 63743,
-   "clients": 10,
-   "dev_clients": 10,
-   "clients_6g": 0,
-   "channel": 161,
-   "bw": 40,
-   "dfs": false,
-   "cfg_channel": 161,
-   "radio_state": "RUN",
-   "tx_power": 26,
-   "tx_power_mode": "?",
-   "max_txpower": 26,
-   "min_rssi_on": true,
-   "min_rssi": -75,
-   "cpu": 11.1,
-   "mem": 60.4,
-   "airtime": 14,
-   "self_use": 1,
-   "interference": 13,
-   "tx_retry": 9.8,
-   "retry_ok": false,
-   "up_sw": "全國資訊主管聯誼會",
-   "up_port": 5,
-   "up_speed": 1000
-  }
- ],
+ "aps": [],
  "offline": [
   {
    "name": "4",
@@ -126,36 +23,199 @@
    "at_venue": true
   }
  ],
- "spares": [],
+ "spares": [
+  {
+   "name": "U6 Pro",
+   "mac": "74:fa:29:70:6a:6d",
+   "ip": "192.168.50.245",
+   "at_venue": true
+  },
+  {
+   "name": "U6 Pro",
+   "mac": "74:fa:29:70:69:65",
+   "ip": "192.168.50.252",
+   "at_venue": true
+  },
+  {
+   "name": "U6 Pro",
+   "mac": "74:fa:29:70:65:01",
+   "ip": "192.168.50.250",
+   "at_venue": true
+  }
+ ],
  "switches": [
   {
    "name": "全國資訊主管聯誼會",
    "mac": "bcb92380507c",
    "ip": "192.168.50.253",
    "model": "Alta · 2/18 埠使用中",
-   "online": true,
+   "online": false,
    "at_venue": true,
-   "poe_used": 6.7,
+   "poe_used": null,
    "poe_budget": null,
    "poe_budget_est": false,
    "poe_pct": null,
-   "temp": 37.8,
+   "temp": null,
    "ports": [
+    {
+     "idx": 1,
+     "ap": null,
+     "label": "",
+     "up": null,
+     "speed": null,
+     "poe": true,
+     "poe_w": null
+    },
+    {
+     "idx": 2,
+     "ap": "U6 Pro",
+     "label": "U6-Pro",
+     "up": null,
+     "speed": null,
+     "poe": true,
+     "poe_w": null
+    },
+    {
+     "idx": 3,
+     "ap": null,
+     "label": "",
+     "up": null,
+     "speed": null,
+     "poe": true,
+     "poe_w": null
+    },
+    {
+     "idx": 4,
+     "ap": "U6 Pro",
+     "label": "U6Pro",
+     "up": null,
+     "speed": null,
+     "poe": true,
+     "poe_w": null
+    },
     {
      "idx": 5,
      "ap": "U6 Pro",
      "label": "U6-Pro",
-     "up": true,
-     "speed": 1000,
+     "up": null,
+     "speed": null,
      "poe": true,
-     "poe_w": 6.7
+     "poe_w": null
+    },
+    {
+     "idx": 6,
+     "ap": null,
+     "label": "",
+     "up": null,
+     "speed": null,
+     "poe": true,
+     "poe_w": null
+    },
+    {
+     "idx": 7,
+     "ap": null,
+     "label": "",
+     "up": null,
+     "speed": null,
+     "poe": true,
+     "poe_w": null
+    },
+    {
+     "idx": 8,
+     "ap": null,
+     "label": "",
+     "up": null,
+     "speed": null,
+     "poe": true,
+     "poe_w": null
+    },
+    {
+     "idx": 9,
+     "ap": null,
+     "label": "",
+     "up": null,
+     "speed": null,
+     "poe": false,
+     "poe_w": null
+    },
+    {
+     "idx": 10,
+     "ap": null,
+     "label": "",
+     "up": null,
+     "speed": null,
+     "poe": false,
+     "poe_w": null
+    },
+    {
+     "idx": 11,
+     "ap": null,
+     "label": "",
+     "up": null,
+     "speed": null,
+     "poe": false,
+     "poe_w": null
+    },
+    {
+     "idx": 12,
+     "ap": null,
+     "label": "",
+     "up": null,
+     "speed": null,
+     "poe": false,
+     "poe_w": null
+    },
+    {
+     "idx": 13,
+     "ap": null,
+     "label": "",
+     "up": null,
+     "speed": null,
+     "poe": false,
+     "poe_w": null
+    },
+    {
+     "idx": 14,
+     "ap": null,
+     "label": "",
+     "up": null,
+     "speed": null,
+     "poe": false,
+     "poe_w": null
+    },
+    {
+     "idx": 15,
+     "ap": null,
+     "label": "",
+     "up": null,
+     "speed": null,
+     "poe": false,
+     "poe_w": null
     },
     {
      "idx": 16,
      "ap": null,
      "label": "全國總會IT(上行)",
-     "up": true,
-     "speed": 1000,
+     "up": null,
+     "speed": null,
+     "poe": false,
+     "poe_w": null
+    },
+    {
+     "idx": 17,
+     "ap": null,
+     "label": "",
+     "up": null,
+     "speed": null,
+     "poe": false,
+     "poe_w": null
+    },
+    {
+     "idx": 18,
+     "ap": null,
+     "label": "",
+     "up": null,
+     "speed": null,
      "poe": false,
      "poe_w": null
     }
@@ -163,6 +223,13 @@
   }
  ],
  "issues": [
+  {
+   "sev": "crit",
+   "title": "交換器 全國資訊主管聯誼會 離線",
+   "detail": "最後位址 192.168.50.253。接在它下面的 AP U6 Pro、U6 Pro、U6 Pro 都會跟著斷線。",
+   "fix": "到現場確認交換器電源指示燈;檢查變壓器或 PoE 輸入,以及往 MikroTik 的上行網路線。",
+   "key": "sw_offline:全國資訊主管聯誼會"
+  },
   {
    "sev": "crit",
    "title": "AP 4 離線",
@@ -186,34 +253,16 @@
   }
  ],
  "summary": {
-  "online": 3,
+  "online": 0,
   "offline": 2,
-  "spares": 0,
+  "spares": 3,
   "switches": 1,
-  "switches_online": 1,
-  "clients": 24,
-  "crit": 3,
+  "switches_online": 0,
+  "clients": 0,
+  "crit": 4,
   "warn": 0
  },
  "history": [
-  {
-   "ts": "04:59",
-   "clients": 0,
-   "ap": {
-    "4": {
-     "air": 1,
-     "retry": 0.0
-    },
-    "5": {
-     "air": 1,
-     "retry": 0.0
-    },
-    "U6 Pro": {
-     "air": 9,
-     "retry": 0.0
-    }
-   }
-  },
   {
    "ts": "05:02",
    "clients": 0,
@@ -2779,6 +2828,11 @@
      "retry": 9.8
     }
    }
+  },
+  {
+   "ts": "12:23",
+   "clients": 0,
+   "ap": {}
   }
  ],
  "optimize": {
