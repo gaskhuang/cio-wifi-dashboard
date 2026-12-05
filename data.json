@@ -1,7 +1,9 @@
 {
- "ts": "2026-12-05 13:52:20",
+ "ts": "2026-12-05 13:55:38",
  "site": "全國資訊主管聯誼會",
- "ssids": [],
+ "ssids": [
+  "MoDA"
+ ],
  "mikrotik": null,
  "crs": null,
  "mt_configured": true,
@@ -16,9 +18,9 @@
    "weak": 0,
    "slow": 0,
    "weakest": null,
-   "uptime": 333,
-   "clients": 0,
-   "dev_clients": 0,
+   "uptime": 563,
+   "clients": 1,
+   "dev_clients": 1,
    "clients_6g": 0,
    "channel": 64,
    "bw": 40,
@@ -31,15 +33,15 @@
    "min_rssi_on": true,
    "min_rssi": -75,
    "cpu": 0.7,
-   "mem": 37.6,
+   "mem": 38.1,
    "airtime": 1,
    "self_use": 1,
    "interference": 0,
-   "tx_retry": 0.0,
+   "tx_retry": 7.4,
    "retry_ok": false,
    "up_sw": null,
    "up_port": null,
-   "up_speed": 2500
+   "up_speed": 100
   }
  ],
  "offline": [
@@ -95,6 +97,13 @@
   },
   {
    "sev": "warn",
+   "title": "AP 4 上行只有 100 Mbps",
+   "detail": "接在 上游交換器,應該要跑 1000 Mbps 以上。速率降到 100 Mbps 通常是網路線或水晶頭有一對線斷了,人多時這台會成為瓶頸。",
+   "fix": "更換 AP 4 的網路線,或重新壓水晶頭;換完到 UniFi 確認該埠回到 1 Gbps。",
+   "key": "uplink_speed:4"
+  },
+  {
+   "sev": "warn",
    "title": "AP 4 使用公司網段 10.178.1.128",
    "detail": "這台 AP 在線,但位址不在現場 192.168.88.x 網段。",
    "fix": "確認 AP 4 接的是現場 switch,以及上游 VLAN／DHCP 設定是否正確。",
@@ -102,7 +111,7 @@
   },
   {
    "sev": "info",
-   "title": "AP 4 剛重開機(5 分鐘前)",
+   "title": "AP 4 剛重開機(9 分鐘前)",
    "detail": "剛套用設定變更會重啟屬正常;若無人調整則是異常重啟。",
    "fix": "若近期沒有改過設定,到 UniFi → 裝置 → AP 4 → 洞察 查看重啟原因,並確認 PoE 供電是否穩定。",
    "key": "AP 4 剛重開機(# 分鐘前)"
@@ -114,29 +123,11 @@
   "spares": 3,
   "switches": 0,
   "switches_online": 0,
-  "clients": 0,
+  "clients": 1,
   "crit": 2,
-  "warn": 2
+  "warn": 3
  },
  "history": [
-  {
-   "ts": "06:25",
-   "clients": 0,
-   "ap": {
-    "4": {
-     "air": 1,
-     "retry": 0.0
-    },
-    "5": {
-     "air": 1,
-     "retry": 0.0
-    },
-    "U6 Pro": {
-     "air": 9,
-     "retry": 0.0
-    }
-   }
-  },
   {
    "ts": "06:28",
    "clients": 0,
@@ -2346,6 +2337,16 @@
     "4": {
      "air": 1,
      "retry": 0.0
+    }
+   }
+  },
+  {
+   "ts": "13:55",
+   "clients": 1,
+   "ap": {
+    "4": {
+     "air": 1,
+     "retry": 7.4
     }
    }
   }
