@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-05 13:55:38",
+ "ts": "2026-12-05 13:58:54",
  "site": "全國資訊主管聯誼會",
  "ssids": [
   "MoDA"
@@ -18,7 +18,7 @@
    "weak": 0,
    "slow": 0,
    "weakest": null,
-   "uptime": 563,
+   "uptime": 706,
    "clients": 1,
    "dev_clients": 1,
    "clients_6g": 0,
@@ -33,11 +33,11 @@
    "min_rssi_on": true,
    "min_rssi": -75,
    "cpu": 0.7,
-   "mem": 38.1,
+   "mem": 38.2,
    "airtime": 1,
    "self_use": 1,
    "interference": 0,
-   "tx_retry": 7.4,
+   "tx_retry": 9.3,
    "retry_ok": false,
    "up_sw": null,
    "up_port": null,
@@ -111,7 +111,7 @@
   },
   {
    "sev": "info",
-   "title": "AP 4 剛重開機(9 分鐘前)",
+   "title": "AP 4 剛重開機(11 分鐘前)",
    "detail": "剛套用設定變更會重啟屬正常;若無人調整則是異常重啟。",
    "fix": "若近期沒有改過設定,到 UniFi → 裝置 → AP 4 → 洞察 查看重啟原因,並確認 PoE 供電是否穩定。",
    "key": "AP 4 剛重開機(# 分鐘前)"
@@ -128,24 +128,6 @@
   "warn": 3
  },
  "history": [
-  {
-   "ts": "06:28",
-   "clients": 0,
-   "ap": {
-    "4": {
-     "air": 1,
-     "retry": 0.0
-    },
-    "5": {
-     "air": 1,
-     "retry": 0.0
-    },
-    "U6 Pro": {
-     "air": 9,
-     "retry": 0.0
-    }
-   }
-  },
   {
    "ts": "06:31",
    "clients": 0,
@@ -2347,6 +2329,16 @@
     "4": {
      "air": 1,
      "retry": 7.4
+    }
+   }
+  },
+  {
+   "ts": "13:58",
+   "clients": 1,
+   "ap": {
+    "4": {
+     "air": 1,
+     "retry": 9.3
     }
    }
   }
