@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-05 08:07:12",
+ "ts": "2026-12-05 08:10:17",
  "site": "全國資訊主管聯誼會",
  "ssids": [
   "MoDA"
@@ -8,8 +8,8 @@
   "ok": true,
   "board": "RB4011iGS+",
   "version": "6.48.4 (stable)",
-  "cpu": 6,
-  "uptime": "13:30:53",
+  "cpu": 2,
+  "uptime": "13:33:58",
   "cpu_temp": 40,
   "psu_fail": [],
   "wan_name": "HiNet(pppoe-out1)",
@@ -30,7 +30,7 @@
     "active": false
    }
   ],
-  "down_mbps": 0.01,
+  "down_mbps": 0.02,
   "up_mbps": 0.02,
   "leases_bound": 12,
   "clients": 7,
@@ -52,10 +52,10 @@
    "weak": 0,
    "slow": 0,
    "weakest": null,
-   "uptime": 48632,
+   "uptime": 48783,
    "clients": 0,
-   "dev_clients": 1,
-   "clients_6g": 1,
+   "dev_clients": 0,
+   "clients_6g": 0,
    "channel": 64,
    "bw": 40,
    "dfs": true,
@@ -66,7 +66,7 @@
    "max_txpower": 26,
    "min_rssi_on": true,
    "min_rssi": -75,
-   "cpu": 1.2,
+   "cpu": 0.7,
    "mem": 38.5,
    "airtime": 1,
    "self_use": 1,
@@ -83,13 +83,13 @@
    "virtual": false,
    "radio": "wifi1",
    "ip": "192.168.50.251",
-   "weak": 1,
+   "weak": 0,
    "slow": 0,
-   "weakest": -77,
-   "uptime": 48612,
+   "weakest": null,
+   "uptime": 48766,
    "clients": 1,
-   "dev_clients": 4,
-   "clients_6g": 3,
+   "dev_clients": 3,
+   "clients_6g": 2,
    "channel": 44,
    "bw": 40,
    "dfs": false,
@@ -100,7 +100,7 @@
    "max_txpower": 26,
    "min_rssi_on": true,
    "min_rssi": -75,
-   "cpu": 2.5,
+   "cpu": 3.1,
    "mem": 38.7,
    "airtime": 1,
    "self_use": 1,
@@ -120,7 +120,7 @@
    "weak": 0,
    "slow": 0,
    "weakest": null,
-   "uptime": 48610,
+   "uptime": 48807,
    "clients": 0,
    "dev_clients": 0,
    "clients_6g": 0,
@@ -134,11 +134,11 @@
    "max_txpower": 26,
    "min_rssi_on": true,
    "min_rssi": -75,
-   "cpu": 6.9,
+   "cpu": 7.1,
    "mem": 57.9,
-   "airtime": 7,
+   "airtime": 9,
    "self_use": 1,
-   "interference": 6,
+   "interference": 8,
    "tx_retry": 0.0,
    "retry_ok": false,
    "up_sw": "全國資訊主管聯誼會",
@@ -154,7 +154,7 @@
    "weak": 0,
    "slow": 0,
    "weakest": null,
-   "uptime": 48588,
+   "uptime": 48831,
    "clients": 0,
    "dev_clients": 0,
    "clients_6g": 0,
@@ -188,7 +188,7 @@
    "weak": 0,
    "slow": 0,
    "weakest": null,
-   "uptime": 48576,
+   "uptime": 48802,
    "clients": 1,
    "dev_clients": 1,
    "clients_6g": 0,
@@ -202,13 +202,13 @@
    "max_txpower": 26,
    "min_rssi_on": true,
    "min_rssi": -75,
-   "cpu": 16.1,
-   "mem": 58.5,
-   "airtime": 9,
+   "cpu": 7.4,
+   "mem": 58.6,
+   "airtime": 8,
    "self_use": 1,
-   "interference": 8,
-   "tx_retry": 0.0,
-   "retry_ok": false,
+   "interference": 7,
+   "tx_retry": 1.5,
+   "retry_ok": true,
    "up_sw": "全國資訊主管聯誼會",
    "up_port": 5,
    "up_speed": 1000
@@ -228,7 +228,7 @@
    "poe_budget": null,
    "poe_budget_est": false,
    "poe_pct": null,
-   "temp": 40.3,
+   "temp": 40.5,
    "ports": [
     {
      "idx": 1,
@@ -237,7 +237,7 @@
      "up": true,
      "speed": 1000,
      "poe": true,
-     "poe_w": 7.8
+     "poe_w": 7.7
     },
     {
      "idx": 2,
@@ -246,7 +246,7 @@
      "up": true,
      "speed": 1000,
      "poe": true,
-     "poe_w": 7
+     "poe_w": 6.9
     },
     {
      "idx": 3,
@@ -255,7 +255,7 @@
      "up": true,
      "speed": 1000,
      "poe": true,
-     "poe_w": 7.7
+     "poe_w": 7.9
     },
     {
      "idx": 4,
@@ -294,29 +294,11 @@
   "spares": 0,
   "switches": 1,
   "switches_online": 1,
-  "clients": 6,
+  "clients": 4,
   "crit": 0,
   "warn": 0
  },
  "history": [
-  {
-   "ts": "00:46",
-   "clients": 0,
-   "ap": {
-    "4": {
-     "air": 1,
-     "retry": 0.0
-    },
-    "5": {
-     "air": 1,
-     "retry": 0.0
-    },
-    "U6 Pro": {
-     "air": 9,
-     "retry": 0.0
-    }
-   }
-  },
   {
    "ts": "00:49",
    "clients": 0,
@@ -2888,6 +2870,24 @@
     "U6 Pro": {
      "air": 9,
      "retry": 0.0
+    }
+   }
+  },
+  {
+   "ts": "08:10",
+   "clients": 4,
+   "ap": {
+    "4": {
+     "air": 1,
+     "retry": 0.0
+    },
+    "5": {
+     "air": 1,
+     "retry": 0.0
+    },
+    "U6 Pro": {
+     "air": 8,
+     "retry": 1.5
     }
    }
   }
