@@ -1,19 +1,48 @@
 {
- "ts": "2026-12-05 13:45:51",
+ "ts": "2026-12-05 13:49:05",
  "site": "全國資訊主管聯誼會",
  "ssids": [],
  "mikrotik": null,
  "crs": null,
  "mt_configured": true,
  "crs_configured": false,
- "aps": [],
- "offline": [
+ "aps": [
   {
    "name": "4",
-   "mac": "8c:ed:e1:90:df:40",
-   "ip": "192.168.50.246",
-   "at_venue": true
-  },
+   "device": "4",
+   "virtual": false,
+   "radio": "wifi1",
+   "ip": "10.178.1.128",
+   "weak": 0,
+   "slow": 0,
+   "weakest": null,
+   "uptime": 135,
+   "clients": 0,
+   "dev_clients": 0,
+   "clients_6g": 0,
+   "channel": 64,
+   "bw": 40,
+   "dfs": true,
+   "cfg_channel": 64,
+   "radio_state": "RUN",
+   "tx_power": 18,
+   "tx_power_mode": "custom",
+   "max_txpower": 26,
+   "min_rssi_on": true,
+   "min_rssi": -75,
+   "cpu": 2.3,
+   "mem": 36.9,
+   "airtime": 1,
+   "self_use": 1,
+   "interference": 0,
+   "tx_retry": 0.0,
+   "retry_ok": false,
+   "up_sw": null,
+   "up_port": null,
+   "up_speed": 1000
+  }
+ ],
+ "offline": [
   {
    "name": "5",
    "mac": "8c:ed:e1:90:91:94",
@@ -45,13 +74,6 @@
  "issues": [
   {
    "sev": "crit",
-   "title": "AP 4 離線",
-   "detail": "現役機 192.168.50.246 失聯,該區域目前沒有訊號涵蓋。",
-   "fix": "1) 檢查該台接的 PoE switch 埠是否供電、網路線是否鬆脫。 2) 若確認硬體故障,拿備用機更換(備用機已在控制器中,接上後改名為 4 即可套用相同設定)。",
-   "key": "AP 4 離線"
-  },
-  {
-   "sev": "crit",
    "title": "AP 5 離線",
    "detail": "現役機 192.168.50.251 失聯,該區域目前沒有訊號涵蓋。",
    "fix": "1) 檢查該台接的 PoE switch 埠是否供電、網路線是否鬆脫。 2) 若確認硬體故障,拿備用機更換(備用機已在控制器中,接上後改名為 5 即可套用相同設定)。",
@@ -70,37 +92,33 @@
    "detail": "alta_watch.js 沒有在跑,或超過 3 分鐘沒更新;交換器與 PoE 狀態暫時無法顯示。",
    "fix": "在 Mac mini 執行 screen -ls 確認 cio-alta 還在,並看 ~/cio-wifi-dashboard/alta.log。",
    "key": "alta_stale"
+  },
+  {
+   "sev": "warn",
+   "title": "AP 4 使用公司網段 10.178.1.128",
+   "detail": "這台 AP 在線,但位址不在現場 192.168.88.x 網段。",
+   "fix": "確認 AP 4 接的是現場 switch,以及上游 VLAN／DHCP 設定是否正確。",
+   "key": "AP 4 使用公司網段 #.#"
+  },
+  {
+   "sev": "info",
+   "title": "AP 4 剛重開機(2 分鐘前)",
+   "detail": "剛套用設定變更會重啟屬正常;若無人調整則是異常重啟。",
+   "fix": "若近期沒有改過設定,到 UniFi → 裝置 → AP 4 → 洞察 查看重啟原因,並確認 PoE 供電是否穩定。",
+   "key": "AP 4 剛重開機(# 分鐘前)"
   }
  ],
  "summary": {
-  "online": 0,
-  "offline": 2,
+  "online": 1,
+  "offline": 1,
   "spares": 3,
   "switches": 0,
   "switches_online": 0,
   "clients": 0,
-  "crit": 3,
-  "warn": 1
+  "crit": 2,
+  "warn": 2
  },
  "history": [
-  {
-   "ts": "06:19",
-   "clients": 0,
-   "ap": {
-    "4": {
-     "air": 1,
-     "retry": 0.0
-    },
-    "5": {
-     "air": 1,
-     "retry": 0.0
-    },
-    "U6 Pro": {
-     "air": 9,
-     "retry": 0.0
-    }
-   }
-  },
   {
    "ts": "06:22",
    "clients": 0,
@@ -2328,6 +2346,16 @@
    "ts": "13:45",
    "clients": 0,
    "ap": {}
+  },
+  {
+   "ts": "13:49",
+   "clients": 0,
+   "ap": {
+    "4": {
+     "air": 1,
+     "retry": 0.0
+    }
+   }
   }
  ],
  "optimize": {
